@@ -59,6 +59,9 @@ Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide
 
 Õppejõule ja tudengile: 
 - isikuandmete nägemine/muutmine
+Tudengile
+- võimalus lisada iseendale uusi koduseid ülesandeid
+
 
 Vigade parandus ja lõplik testimine
 
