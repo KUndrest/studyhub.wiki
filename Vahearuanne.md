@@ -25,7 +25,7 @@ Taskid:
 - tähtaegade/koduste ülesannete kuvamine konkreetse aine tähtaegade/koduste ülesannete nimekirjas - Elina 0,3p Tähtaeg: 14.02
 - tähtaegade/koduste ülesannete kuvamine tudengile aine tähtaegade/koduste ülesannete nimekirjas - Elina 0,3p Tähtaeg: 14.02
 
-Tegime valmis ka II iteratsiooni kasutusjuhtudele frontendid.   
+Teeme valmis ka II iteratsiooni kasutusjuhtudele frontendid.   
 
 ## Grupitöö
 - Laadisime kõik vajalikud rakendused ja tegime kõikidele grupiliikmetele juurdepääsu.
@@ -45,7 +45,7 @@ Tegime valmis ka II iteratsiooni kasutusjuhtudele frontendid.
 
 
 
-
+***
 Vahearuanne sisaldab: 
 - Esimene iteratsioon on välja kirjutatud user storydena (user storyd on jagatud taskideks; igal taskil on vastutaja, mahuhinnang ja tähtaeg)
 - Raport iga liikme tehtud tööde kohta alates aine algusest 
