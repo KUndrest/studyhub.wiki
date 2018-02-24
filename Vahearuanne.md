@@ -1,4 +1,4 @@
-## I iteratsiooni kasutusjuhud
+## I iteratsiooni kasutusjuhud (1p = ~10h)
 ### Aine lisamine:
 Õppejõud soovib süsteemi lisada ainet, et tudengid saaksid ennast ainele registreerida ning õppejõud saaks panna neile tähtaegu/koduseid ülesandeid ning hindeid/punkte.
 Taskid:
