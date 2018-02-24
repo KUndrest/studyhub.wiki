@@ -41,7 +41,10 @@ Teeme valmis ka II iteratsiooni kasutusjuhtudele frontendid.
 - 
 
 ### Kristin:
-- 
+- projekti alguse tegemine ja GitHubi üles panemine
+- aine lisamise ja ainele registreerimise HTMLid
+- avalehe (registreerimise + sisselogimise) HTML
+- dokumentide haldamine ja lisamine Wikisse
 
 
 
