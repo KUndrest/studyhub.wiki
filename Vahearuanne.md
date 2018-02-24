@@ -41,15 +41,14 @@ Teeme valmis ka II iteratsiooni kasutusjuhtudele frontendid.
 - 
 
 ### Kristin:
+- vajalike rakenduste allalaadimine
+- õppeaine kodulehel olevate videote vaatamine
 - projekti alguse tegemine ja GitHubi üles panemine
 - aine lisamise ja ainele registreerimise HTMLid
 - avalehe (registreerimise + sisselogimise) HTML
 - dokumentide haldamine ja lisamine Wikisse
 
-
-
-***
-Vahearuanne sisaldab: 
-- Esimene iteratsioon on välja kirjutatud user storydena (user storyd on jagatud taskideks; igal taskil on vastutaja, mahuhinnang ja tähtaeg)
-- Raport iga liikme tehtud tööde kohta alates aine algusest 
-- Lühike ülevaade projekti seisust ja tekkinud probleemidest, sh kas on valdkondi, kus vajate abi
+## Ülevaade:
+- projekti seis
+- tekkinud probleemid?
+- sh kas on valdkondi, kus vajame abi?
