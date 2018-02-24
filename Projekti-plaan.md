@@ -9,7 +9,7 @@ Idee: StudyHub - tudengitele ja õppejõududele mõeldud keskkond, kus on võima
 ### 1. Iteratsioon - Veebilehe Mock-up’d
 
 Mock-up (kõikidele):
-- avalehe vaade = registreerimise vaade + sisselogimine
+- avalehe vaade (registreerimine + sisselogimine)
 
 Mock-up (tudengile): 
 - tudeng näeb avalehe vaadet (uudistevoog + menüü valikud)
@@ -24,44 +24,33 @@ Mock-up (õppejõule):
 - õppejõul on võimalik hallata hindeid
 
 Arendamine:
-- registreerimise ja sisselogimise tegemine (sisestusväljad, autentimine)
-- tudengi avaleht
-- õppejõu avaleht
+- aine lisamine õppejõule
+- ainele registreerimine tudengile
+- tähtaegade/koduste ülesannete lisamine õppejõule
 
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 Andmebaasi tegemine.
 
 ### 2. Iteratsioon
 
-Arendamine
-
-Õppejõule: 
-- ainete valimine/lisamine/muutmine 
-
-Tudengile:
-- ainele registreerimine
-
-Õppejõule:
-- koduste ülesannete lisamine/muutmine
-
-Tudengile:
-- koduste ülesannete nägemine
-
-Õppejõule:
-- hinnete lisamine/muutmine
-
-Tudengile:
-- hinnete nägemine
+Arendamine:
+- tähtaegade koduste ülesannete vaatamine tudengile
+- hinnete/punktide lisamine õppejõule
+- hinnete/punktide vaatamine tudengile
+- tähtaegade/koduste ülesannete muutmine/kustutamine õppejõule
+- hinnete/punktide muutmine/kustutamine õppejõule
+- registreerimine uudistajale
+- sisselogimine kasutajale
 
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 
 ### 3. Iteratsioon
 
-Õppejõule ja tudengile: 
-- isikuandmete nägemine/muutmine
-Tudengile
-- võimalus lisada iseendale uusi koduseid ülesandeid
-
+Arendamine:
+- tähtaegade/koduste ülesannete lisamine tudengile
+- tähtaegade/koduste ülesannete muutmine/kustutamine tudengile
+- aine muutmine/kustutamine õppejõule
+- isikuandmete nägemine/muutmine kasutajale
 
 Vigade parandus ja lõplik testimine
 
