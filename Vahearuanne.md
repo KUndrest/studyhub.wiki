@@ -49,6 +49,6 @@ Teeme valmis ka II iteratsiooni kasutusjuhtudele frontendid.
 - dokumentide haldamine ja lisamine Wikisse
 
 ## Ülevaade:
-- projekti seis
+- projekti seis?
 - tekkinud probleemid?
 - sh kas on valdkondi, kus vajame abi?
