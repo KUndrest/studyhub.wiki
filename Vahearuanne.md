@@ -35,7 +35,11 @@ Teeme valmis ka II iteratsiooni kasutusjuhtudele frontendid.
 
 ## Iga grupiliikme töö:
 ### Andra:
-- 
+- vajalike rakenduste allalaadimine
+- õppeaine kodulehel olevate videote vaatamine
+- õppejõu poolt vaadatavate HTMLide loomine:
+- tähtaegade/koduste ülesannete lisamise, muutmise ja kustutamise HTMLid
+- hinnete/punktide lisamise, muutmise ja kustutamise HTMLid
 
 ### Elina:
 - 
@@ -49,6 +53,7 @@ Teeme valmis ka II iteratsiooni kasutusjuhtudele frontendid.
 - dokumentide haldamine ja lisamine Wikisse
 
 ## Ülevaade:
-- projekti seis?
-- tekkinud probleemid?
-- sh kas on valdkondi, kus vajame abi?
+- projekti seis? Hetkel oleme jõudnud valmis teha HTMLid, järgmisena võtame ette andmebaasi ning backendi.
+- tekkinud probleemid? Probleeme on olnud nõutud tehnoloogiate rakendamisega, ei ole kindlustunnet, kas oleme vajalike asjadega õigesti hakkama saanud. Segaseks on jäänud, mida täpselt ja kuidas peame midagi tegema.
+- sh kas on valdkondi, kus vajame abi? Kuna varasemaselt pole kokku puutunud sarnaste tehnoloogiatega, mida projektis tuleb rakendada (spring boot, aurelia jne), siis nende kasutamisel oma projektis tekib nii mõningaid küsimusi.
+Samuti ei ole me enne javat õppinud, seega arvatavasti võib küsimusi ka selles osas tekkida.
