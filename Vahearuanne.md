@@ -42,7 +42,11 @@ Teeme valmis ka II iteratsiooni kasutusjuhtudele frontendid.
 - hinnete/punktide lisamise, muutmise ja kustutamise HTMLid
 
 ### Elina:
-- 
+- vajalike rakenduste allalaadimine
+- õppeaine kodulehel olevate videote vaatamine
+- tudengi poolt vaadatavate HTMLide loomine:
+- tähtaegade/koduste ülesannete vaatamise HTMLid
+- hinnete/punktide vaatamise HTMLid
 
 ### Kristin:
 - vajalike rakenduste allalaadimine
