@@ -4,9 +4,9 @@
 
 3. Respect People - hoiame pidevalt omavahel aktiivset arutelu ja suhtlust, kuulates ära kõikide vaated ja arvamused, et leida kõige parem lahendus. Usaldame oma liikmete otsusi valdkonnas, kus nad end tugevalt tunnevad.
 
-4. Build Quality In - proovime automatiseerida protsesse (eriti korratavaid ja tüütuid protsesse) ja teha veakindel süsteem (võiks see olla, kuid me pole piisavalt kogenud, et seda ka saavutada 😃).
+4. Build Quality In - proovime terve projekti vältel jälgida oma projekti kvaliteeti, võimalusel proovime automatiseerida protsesse (eriti korratavaid ja tüütuid protsesse) ja teha veakindel süsteem (võiks see olla, kuid me pole piisavalt kogenud, et seda ka saavutada 😃).
 
-5. Optimise The Whole - optiseerime väärtusvoogu vastavalt eesmärgile.
+5. Optimise The Whole - optimiseerime kogu väärtusvoogu vastavalt eesmärgile.
 
 ***
 
