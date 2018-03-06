@@ -22,8 +22,8 @@ Taskid:
 Taskid:
 - frontend(tähtaegade/koduste ülesannete lisamise vormi loomine) - Andra - 0,5p Tähtaeg: 20.02
 - tähtaegade/koduste ülesannete lisamine andmebaasi - Elina 0,4p Tähtaeg: 07.02
-- tähtaegade/koduste ülesannete kuvamine konkreetse aine tähtaegade/koduste ülesannete nimekirjas - Elina 0,3p Tähtaeg: 14.02
-- tähtaegade/koduste ülesannete kuvamine tudengile aine tähtaegade/koduste ülesannete nimekirjas - Elina 0,3p Tähtaeg: 14.02
+- tähtaegade/koduste ülesannete kuvamine konkreetse aine tähtaegade/koduste ülesannete nimekirjas - Elina 0,3p Tähtaeg: 7.02
+- tähtaegade/koduste ülesannete kuvamine tudengile aine tähtaegade/koduste ülesannete nimekirjas - Elina 0,3p Tähtaeg: 7.02
 
 Teeme valmis ka II iteratsiooni kasutusjuhtudele frontendid.   
 
