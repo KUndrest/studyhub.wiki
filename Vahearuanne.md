@@ -3,8 +3,8 @@
 Õppejõud soovib süsteemi lisada ainet, et tudengid saaksid ennast ainele registreerida ning õppejõud saaks panna neile tähtaegu/koduseid ülesandeid ning hindeid/punkte.
 Taskid:
 - frontend(aine lisamise vormi loomine) - Kristin 0,3p Tähtaeg: 20.02
-andmebaasi loomine - Elina 0,5p Tähtaeg: 28.02
-- klass User, mis sisaldab @Entity annotatsiooni ja sisestada testkasutajad sinna - Elina 0,2p Tähtaeg: 07.02
+andmebaasi loomine - Andra 0,5p Tähtaeg: 28.02
+- klass User, mis sisaldab @Entity annotatsiooni ja sisestada testkasutajad sinna - Andra 0,2p Tähtaeg: 07.02
 - aine lisamine andmebaasi ja sidumine õppejõuga - Andra 0,4p Tähtaeg: 07.02
 - aine kuvamine kasutaja(õppejõu) ainete nimekirjas - Andra 0,3p Tähtaeg: 07.02
 - lisatud aine kuvamine tudengi ainetele registreerimise nimekirjas - Andra 0,3p Tähtaeg: 07.02
