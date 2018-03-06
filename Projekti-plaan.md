@@ -34,13 +34,13 @@ Andmebaasi tegemine.
 ### 2. Iteratsioon
 
 Arendamine:
-- tähtaegade koduste ülesannete vaatamine tudengile
+- tähtaegade/koduste ülesannete vaatamine tudengile
+- registreerimine uudistajale
+- sisselogimine kasutajale
 - hinnete/punktide lisamine õppejõule
 - hinnete/punktide vaatamine tudengile
 - tähtaegade/koduste ülesannete muutmine/kustutamine õppejõule
 - hinnete/punktide muutmine/kustutamine õppejõule
-- registreerimine uudistajale
-- sisselogimine kasutajale
 
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 
