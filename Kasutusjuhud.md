@@ -1,6 +1,6 @@
 [see on dokument, mida täiendame jooksvalt tekkinud muudatustega - näiteks kui võtame midagi järgmistest iteratsioonidest ette või lisame uusi kasutusjuhte või leiame kohti, mis vajaksid tegelemist/parandamist]
                                                        
-                                                          1 päev = ~10h
+                                          1 päev = ~10h
 
 # I iteratsioon
 ### Aine lisamine:
