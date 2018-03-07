@@ -1,4 +1,7 @@
-                                             1 päev = ~10h
+[see on dokument, mida täiendame jooksvalt tekkinud muudatustega - näiteks kui võtame midagi järgmistest iteratsioonidest ette või lisame uusi kasutusjuhte või leiame kohti, mis vajaksid tegelemist/parandamist]
+                                                       
+                                                          1 päev = ~10h
+
 # I iteratsioon
 ### Aine lisamine:
 Õppejõud soovib süsteemi lisada ainet, et tudengid saaksid ennast ainele registreerida ning õppejõud saaks panna neile tähtaegu/koduseid ülesandeid ning hindeid/punkte.
