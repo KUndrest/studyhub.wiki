@@ -107,7 +107,8 @@ Taskid:
 - footerid htmlidele
 - popup vaated ei kao ära (nt tähtaegade lisamisega ja navbaril aine lisamisega)
 - leht ei refreshi automaatselt (nt kui midagi lisatakse)
-- ainele registreerimise popupil tickboxid ei tööta korralikult 
+- ainele registreerimise popupil tickboxid ei tööta korralikult
+- registreerimise vormil 'kinnita parool'il ei ole funktsionaalsust 
 
 ### Aja järgi sorteerimised (tähtaegadele, hinnetele?):
 …
