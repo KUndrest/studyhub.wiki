@@ -103,12 +103,15 @@ Taskid:
 
 
 # III iteratsioon
-### Vead: 
-- DISAIN?? taustapilt?
+### Vead + tähelepanekud: 
+- DISAIN!!! (taustapilt, footerile õrn taustavärv nagu navbarilgi ning teha sama suureks nagu navbar ja ka äärest ääreni) 
+- registreerimise vormil tudengi/õppejõu radio buttonid ei näita korralikult
+- ainele registreerimise popupil tickboxid ei tööta korralikult
 - popup vaated ei kao ära (nt tähtaegade lisamisega ja navbaril aine lisamisega)
 - leht ei refreshi automaatselt (nt kui midagi lisatakse)
-- ainele registreerimise popupil tickboxid ei tööta korralikult
-- registreerimise vormil tudengi/õppejõu radio buttonid ei näita korralikult
+- pealehe vormil 'jäta mind meelde' ja 'unustasid parooli?' - neil pole reaalselt funktsionaalsust (nice to have värk)
+- index.html ei toimi nii nagu peab? telefoni vaade puudub ju
+
 - TEGEMATA: ainele registreerimine tudengile... 
 
 ### Aja järgi sorteerimised (tähtaegadele, hinnetele?):
