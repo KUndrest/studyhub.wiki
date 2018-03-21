@@ -109,6 +109,7 @@ Taskid:
 - leht ei refreshi automaatselt (nt kui midagi lisatakse)
 - ainele registreerimise popupil tickboxid ei tööta korralikult
 - registreerimise vormil tudengi/õppejõu radio buttonid ei näita korralikult
+- disain?? taustapilt?
 - TEGEMATA: ainele registreerimine tudengile... 
 
 ### Aja järgi sorteerimised (tähtaegadele, hinnetele?):
