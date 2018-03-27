@@ -104,8 +104,7 @@ Taskid:
 
 # III iteratsioon
 ### Vead + tähelepanekud: 
-- DISAIN!!! (taustapilt) 
-- ainele registreerimise popupil tickboxid ei tööta korralikult
+- DISAIN!!! vormid-väljad VALGED, nupud HALLID, footer ja navbar võiks olla ka õrn helehall või valge :)
 - popup vaated ei kao ära (nt tähtaegade lisamisega ja navbaril aine lisamisega)
 - leht ei refreshi automaatselt (nt kui midagi lisatakse)
 - index.html ei toimi nii nagu peab? telefoni vaade puudub ju
