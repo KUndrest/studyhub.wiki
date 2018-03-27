@@ -104,7 +104,10 @@ Taskid:
 
 # III iteratsioon
 ### Vead + tähelepanekud: 
-- DISAIN!!! vormid-väljad VALGED, nupud HALLID, footer ja navbar võiks olla ka õrn helehall või valge :)
+- DISAIN!!! 
+-- vormid-väljad VALGED, nupud HALLID, footer ja navbar võiks olla ka helehall või valge :)
+-- footeri ja scrollimise värk.. -> styles.css all kirjeldatud probleem seoses positionitega jne
+-- kui leht on suurem kui meie backgroundi pilt, siis on see valge, seega peaks repeati ikka külge panema..
 - popup vaated ei kao ära (nt tähtaegade lisamisega ja navbaril aine lisamisega)
 - leht ei refreshi automaatselt (nt kui midagi lisatakse)
 - index.html ei toimi nii nagu peab? telefoni vaade puudub ju
