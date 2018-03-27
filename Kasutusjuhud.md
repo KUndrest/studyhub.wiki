@@ -104,12 +104,12 @@ Taskid:
 
 # III iteratsioon
 ### Vead + tähelepanekud: 
-- DISAIN!!! (taustapilt, footerile õrn taustavärv nagu navbarilgi ning teha sama suureks nagu navbar ja ka äärest ääreni) 
+- DISAIN!!! (taustapilt) 
 - ainele registreerimise popupil tickboxid ei tööta korralikult
 - popup vaated ei kao ära (nt tähtaegade lisamisega ja navbaril aine lisamisega)
 - leht ei refreshi automaatselt (nt kui midagi lisatakse)
-- pealehe vormil 'jäta mind meelde' ja 'unustasid parooli?' - neil pole reaalselt funktsionaalsust (nice to have värk)
 - index.html ei toimi nii nagu peab? telefoni vaade puudub ju
+- pealehe vormil 'jäta mind meelde' ja 'unustasid parooli?' - neil pole reaalselt funktsionaalsust (nice to have värk)
 
 - TEGEMATA: ainele registreerimine tudengile... 
 
