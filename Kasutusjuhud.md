@@ -105,7 +105,6 @@ Taskid:
 # III iteratsioon
 ### Vead + tähelepanekud: 
 - DISAIN!!! (taustapilt, footerile õrn taustavärv nagu navbarilgi ning teha sama suureks nagu navbar ja ka äärest ääreni) 
-- registreerimise vormil tudengi/õppejõu radio buttonid ei näita korralikult
 - ainele registreerimise popupil tickboxid ei tööta korralikult
 - popup vaated ei kao ära (nt tähtaegade lisamisega ja navbaril aine lisamisega)
 - leht ei refreshi automaatselt (nt kui midagi lisatakse)
