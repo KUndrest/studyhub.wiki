@@ -1,0 +1,2 @@
+II iteratsiooni kohta:
+
