@@ -112,14 +112,14 @@ Taskid:
 - TEGEMATA SEOSED: -- ainele registreerimine tudengile -- õppejõu olek mingis kindlas aines + ülesannete/hinnete lisamisel vaja seos külge luua ka ainega -- sisselogimine.. seos kindla inimesega, seega kindlalt tema asju kuvada ja temaga seosed luua
 - TESTID!
  
-### Aja järgi sorteerimised (tähtaegadele, hinnetele tudengi avalehel):
+### Aja järgi sorteerimised (tähtaegadele, hinnetele tudengi avalehel)
 
-### Kalender tähtaegade lisamisele:
+### Kalender tähtaegade lisamisele
 
-### Kodutöö vaatamise vaade (popup):
+### Kodutöö vaatamise vaade (popup)
 
-### Kontrollid tähtaja ja aine ja hinnete lisamistele (et ei saaks tühjade väljadega teha):
+### Kontrollid tähtaja ja aine ja hinnete lisamistele (et ei saaks tühjade väljadega teha)
 
-### Aine muutmine/kustutamine (õppejõud):
+### Aine muutmine/kustutamine (õppejõud)
 
-### Isikuandmete nägemise/muutmise kasutusjuhud (tudengile ja õppejõule):
+### Isikuandmete nägemise/muutmise kasutusjuhud (tudengile ja õppejõule)
