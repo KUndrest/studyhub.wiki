@@ -103,7 +103,7 @@ Taskid:
 
 # III iteratsioon
 ### Vead + tähelepanekud: 
-- popup vaated ei kao ära, kui vormi submittida (nt tähtaegade lisamisega ja navbaril aine lisamisega) ning leht ei refreshi automaatselt (nt kui midagi lisatakse)--- .js'i kirjutada meetoditesse, et kutsuks uuesti vajalikud meetodid välja ning see refreshibki :)
+- popup vaated ei kao ära, kui vormi submittida (nt tähtaegade lisamisega ja navbaril aine lisamisega) ning leht ei refreshi automaatselt (nt kui midagi lisatakse)--- .js'i kirjutada meetoditesse, et kutsuks uuesti vajalikud meetodid välja ning see refreshibki... ok tegelt päris mitte :)
 - index.html ei toimi nii nagu peab? telefoni vaade puudub ju
 - pealehe vormil 'jäta mind meelde' ja 'unustasid parooli?' - neil pole reaalselt funktsionaalsust (nice to have värk)
 
