@@ -103,18 +103,18 @@ Taskid:
 
 # III iteratsioon
 ### Vead + tähelepanekud: 
-- popup vaated ei kao ära, kui vormi submittida (nt tähtaegade lisamisega ja navbaril aine lisamisega) ning leht ei refreshi automaatselt (nt kui midagi lisatakse)--- .js'i kirjutada meetoditesse, et kutsuks uuesti vajalikud meetodid välja ning see refreshibki... ok tegelt päris mitte :)
+- popup vaated ei kao ära, kui vormi submittida (nt tähtaegade lisamisega ja navbaril aine lisamisega) ning leht ei refreshi automaatselt (nt kui midagi lisatakse) --- .js'i kirjutada meetoditesse, et kutsuks uuesti vajalikud meetodid välja ja paneks popup modeli kinni ning siis peakski refreshima... vb kuidagi nii :)
 - index.html ei toimi nii nagu peab? telefoni vaade puudub ju
 - pealehe vormil 'jäta mind meelde' ja 'unustasid parooli?' - neil pole reaalselt funktsionaalsust (nice to have värk)
 
-- TEGEMATA? SEOSED: -- ainele registreerimine tudengile -- õppejõu olek mingis kindlas aines + ülesannete/hinnete lisamisel vaja seos külge luua ka ainega -- sisselogimine.. seos kindla inimesega, seega kindlalt tema asju kuvada ja temaga seosed luua
+- TEGEMATA? SEOSED: -- ainele registreerimine tudengile -- õppejõu olek mingis kindlas aines + ülesannete/hinnete lisamisel vaja seos külge luua ka ainega -- sisselogimine.. seos kindla inimesega, seega kindlalt tema asju kuvada ja temaga seosed luua -- õppejõu aine lisamisel konkreetse õppejõuga ka siduda
 - TESTID!!!
  
-### Aja järgi sorteerimised (tähtaegadele, hinnetele tudengi avalehel)
+### Aja järgi sorteerimised (tähtaegadele + hinnetele tudengi avalehel)
 
 ### Kalender tähtaegade lisamisele
 
-### Kodutöö vaatamise vaade (popup)
+### Kodutöö vaatamise popup
 
 ### Kontrollid tähtaja ja aine ja hinnete lisamistele (et ei saaks tühjade väljadega teha)
 
