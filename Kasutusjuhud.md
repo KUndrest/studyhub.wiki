@@ -71,7 +71,6 @@ Taskid:
 - frontend(tabeli loomine tudengite nimekirja ja kuupäevadega, hinde/punktide lisamise võimaluse loomine) - Andra 0,5p Tähtaeg: 20.02
 - hinde/punkti lisamine andmebaasi - Andra 0.5p Tähtaeg: 28.03
 - hinnete/punktide kuvamine konkreetse aine hinnete/punktide tabelis - Andra 0,5p Tähtaeg: 28.03
-- kontrollid väljadele - Andra 0,2p Tähtaeg: 28.03
 
 ### Hinnete/punktide vaatamine:
 Tudeng soovib süsteemist vaadata õppejõudude poolt sisestatud hindeid/punkte, et saada ülevaadet enda õppetöö seisust ning selle tulemustest.
@@ -104,57 +103,23 @@ Taskid:
 
 # III iteratsioon
 ### Vead + tähelepanekud: 
-- DISAIN!!! 
--- vormid-väljad VALGED, nupud HALLID, footer ja navbar võiks olla ka helehall või valge :)
--- footeri ja scrollimise värk.. -> styles.css all kirjeldatud probleem seoses positionitega jne
--- kui leht on suurem kui meie backgroundi pilt, siis on see valge, seega peaks repeati ikka külge panema..
-- popup vaated ei kao ära (nt tähtaegade lisamisega ja navbaril aine lisamisega)
+- DISAIN!!! vormid-väljad VALGED, nupud HALLID, footer ja navbar võiks olla ka helehall või valge :)
+- popup vaated ei kao ära, kui vormi submittida (nt tähtaegade lisamisega ja navbaril aine lisamisega)
 - leht ei refreshi automaatselt (nt kui midagi lisatakse)
 - index.html ei toimi nii nagu peab? telefoni vaade puudub ju
 - pealehe vormil 'jäta mind meelde' ja 'unustasid parooli?' - neil pole reaalselt funktsionaalsust (nice to have värk)
 
-- TEGEMATA: ainele registreerimine tudengile... 
-
-### Aja järgi sorteerimised (tähtaegadele, hinnetele?):
-…
-
-Taskid:
-- frontend - ... 0,2p Tähtaeg: ...
-- backend - ... 0,2p Tähtaeg: ...
+- TEGEMATA SEOSED: -- ainele registreerimine tudengile -- õppejõu olek mingis kindlas aines + ülesannete/hinnete lisamisel vaja seos külge luua ka ainega -- sisselogimine.. seos kindla inimesega, seega kindlalt tema asju kuvada ja temaga seosed luua
+- TESTID!
+ 
+### Aja järgi sorteerimised (tähtaegadele, hinnetele tudengi avalehel):
 
 ### Kalender tähtaegade lisamisele:
-…
-
-Taskid:
-- frontend - ... 0,2p Tähtaeg: ...
-- backend - ... 0,2p Tähtaeg: ...
 
 ### Kodutöö vaatamise vaade (popup):
-…
 
-Taskid:
-- frontend (teha vaade) - ... 0,3p Tähtaeg: ...
-- kontrollid kodutöö ja aine väljadele - ... 0,2p Tähtaeg: ...
-
-### Kontrollid tähtaja ja aine lisamistele (et ei saaks tühjade väljadega teha):
-…
-
-Taskid:
-- kontrollid tähtaja ja aine lisamisvormi väljadele - ... 0,2p Tähtaeg: ...
+### Kontrollid tähtaja ja aine ja hinnete lisamistele (et ei saaks tühjade väljadega teha):
 
 ### Aine muutmine/kustutamine (õppejõud):
-…
-
-Taskid:
-- frontend - … 0,3p Tähtaeg: ...
-- backend - … 0,4p Tähtaeg: ...
 
 ### Isikuandmete nägemise/muutmise kasutusjuhud (tudengile ja õppejõule):
-…
-...
-
-Taskid:
-- frontend - ... 0,5p Tähtaeg: ...
-- backend - ... 1p Tähtaeg: ...
-
-Vigade parandus ja lõplik testimine
