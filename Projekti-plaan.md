@@ -27,6 +27,7 @@ Arendamine:
 - aine lisamine õppejõule
 - ainele registreerimine tudengile
 - tähtaegade/koduste ülesannete lisamine õppejõule
+- tähtaegade/koduste ülesannete vaatamine tudengile
 
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 Andmebaasi tegemine.
@@ -34,7 +35,6 @@ Andmebaasi tegemine.
 ### 2. Iteratsioon
 
 Arendamine:
-- tähtaegade/koduste ülesannete vaatamine tudengile
 - registreerimine uudistajale
 - sisselogimine kasutajale
 - hinnete/punktide lisamine õppejõule
@@ -56,8 +56,8 @@ Vigade parandus ja lõplik testimine
 
 ## Tööjaotus
 - Kõik programmeerime ning arutame ühiselt
-- Kristin hoolitseb dokumentatsiooni eest ning hoiab silma peal testimisel
-- Elina hoiab silma peal frontendil
+- Kristin hoolitseb dokumentatsiooni eest ning hoiab silma peal frontendil
+- Elina hoiab silma peal testimisel
 - Andra hoiab silma peal backendil
 - Tööjaotuses proovime üksteist täiendada ja täpsemad ülesanded kujunevad jooksvalt
 
