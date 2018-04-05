@@ -1,20 +1,5 @@
 # II iteratsiooni kasutusjuhud (1p = ~10h)
 
-## Registreerimise kasutusjuhud:
-Õppejõud soovib identifitseerida ennast veebilehe kasutajaks, et lisada/muuta tudengitele tähtaegu/koduseid ülesandeid ning hindeid/punkte. Tudeng soovib identifitseerida ennast veebilehe kasutajaks, et näha õppejõudude poolt lisatud tähtaegu/koduseid ülesandeid ning hindeid/punkte.
-
-Taskid:
-- frontendi tegemine(registreerimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
-- backend(kasutaja salvestamine andmebaasi) - Kristin 1p Tähtaeg: 21.03
-- kontrollid väljadele - Kristin 0,2p Tähtaeg: 21.03
-
-## Sisselogimise kasutusjuhud:
-Kasutajana soovib õppejõud identifitseerida ennast veebilehele, et lisada/muuta tähtaegu/koduseid ülesandeid ning hindeid/punkte. Kasutajana soovib tudeng identifitseerida ennast veebilehele, et näha õppejõudude poolt lisatud tähtaegu/koduseid ülesandeid ning hindeid/punkte.
-
-Taskid:
-- frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
-- backend(kasutaja tuvastamine andmebaasist) - Elina 1p Tähtaeg: 21.03
-
 ## Hinnete/punktide lisamine:
 Õppejõud soovib süsteemi lisada hindeid/punkte, et tudengid saaksid näha õppejõu poolt lisatud hindeid/punkte oma ainetes.
 
@@ -44,12 +29,20 @@ Taskid:
 - frontend(tähtaegade/koduste ülesannete listile teha muuda ja kustuta nupud) - Andra 0,2p Tähtaeg: 20.02
 - tähtaegade/koduste ülesannete muutmine/kustutamine andmebaasist- Kristin 0,4p Tähtaeg: 4.04
 
-## Hinnete/punktide muutmine/kustutamine:
-Õppejõud soovib süsteemi lisatud hindeid/punkte muuta/kustutada, et tudengid saaksid näha õppejõu poolt lisatud õigeid(muutunud) hindeid/punkte või kustutamise korral mitte näha kustutatud hindeid/punkte.
+## Registreerimise kasutusjuhud:
+Õppejõud soovib identifitseerida ennast veebilehe kasutajaks, et lisada/muuta tudengitele tähtaegu/koduseid ülesandeid ning hindeid/punkte. Tudeng soovib identifitseerida ennast veebilehe kasutajaks, et näha õppejõudude poolt lisatud tähtaegu/koduseid ülesandeid ning hindeid/punkte.
 
 Taskid:
-- frontend(hinde/punktide lisamise juurde kustuta nupu lisamine) - Andra 0.2p Tähtaeg: 20.02
-- hinnete/punktide muutmine/kustutamine andmebaasist - Andra 0,4p Tähtaeg: 04.04
+- frontendi tegemine(registreerimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
+- backend(kasutaja salvestamine andmebaasi) - Kristin 1p Tähtaeg: 21.03
+- kontrollid väljadele - Kristin 0,2p Tähtaeg: 21.03
+
+## Sisselogimise kasutusjuhud:
+Kasutajana soovib õppejõud identifitseerida ennast veebilehele, et lisada/muuta tähtaegu/koduseid ülesandeid ning hindeid/punkte. Kasutajana soovib tudeng identifitseerida ennast veebilehele, et näha õppejõudude poolt lisatud tähtaegu/koduseid ülesandeid ning hindeid/punkte.
+
+Taskid:
+- frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
+- backend(kasutaja tuvastamine andmebaasist) - Elina 1p Tähtaeg: 21.03
 
 ## Grupitöö
 - Lisasime hinnete lisamise õppejõule ja hinnete vaatamise tudengile
