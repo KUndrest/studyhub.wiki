@@ -111,6 +111,8 @@ Taskid:
 
 ### TESTID
 
+### Headeri muutmine/kustutamine
+
 ### Tähtaja vaatamise popup (Mis kuvaks ka tähtaja selgitust)
 
 ### Aine muutmine/kustutamine (õppejõud)
