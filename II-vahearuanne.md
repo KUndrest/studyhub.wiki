@@ -71,6 +71,7 @@ Kristin:
 - Registreerimine süsteemi
 - Ainele registreerimise parandus
 - Frontendi parandused + disain
+- Dokumendid Wikis
 - Ühiktestimine
 
 ## Ülevaade:
