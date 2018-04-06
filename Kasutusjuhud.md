@@ -120,10 +120,14 @@ Taskid:
 
 ### Pealehe vaade (kui väiksem ekraan, siis vorm on pekkis)
 
-### Aja järgi sorteerimised (tähtaegadele tudengil + hinnetele tudengi avalehel) - nice to have
+### Aja järgi sorteerimised (tähtaegadele tudengil + hinnetele tudengi avalehel)
+nice to have
 
-### Kalender tähtaegade lisamisele - nice to have
+### Kalender tähtaegade lisamisele
+nice to have
 
-### Isikuandmete nägemise/muutmise kasutusjuhud (tudengile ja õppejõule) - nice to have
+### Isikuandmete nägemise/muutmise kasutusjuhud (tudengile ja õppejõule)
+nice to have
 
-### 'jäta mind meelde' ja 'unustasid parooli?' - nice to have
+### 'jäta mind meelde' ja 'unustasid parooli?'
+nice to have
