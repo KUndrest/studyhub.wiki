@@ -59,18 +59,19 @@ Andra:
 - Hinnete lisamine õppejõule
 - Hinnete muutmine/kustutamine õppejõule
 - Andmebaasi seoste parandused
+- Sisselogimise uurimine
 - Ühiktestimine
 
 Elina:
 - Hinnete kuvamine tudengile
-- Tähtaegade muutmine/kustutamine õppejõule ja tundegile
+- Tähtaegade muutmine/kustutamine õppejõule ja tudengile
 - Sisselogimise uurimine
 - Ühiktestimine
 
 Kristin:
 - Registreerimine süsteemi
 - Ainele registreerimise parandus
-- Frontendi parandused + disain
+- Frontendi täiendused/parandused + disain
 - Dokumendid Wikis
 - Ühiktestimine
 
