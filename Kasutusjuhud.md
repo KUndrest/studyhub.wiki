@@ -102,7 +102,7 @@ Taskid (kes ja kui kaua):
 
 Taskid:
 - frontend(hinde/punktide lisamise juurde kustuta nupu lisamine) - Andra 0.2p Tähtaeg: 20.02
-- hinnete/punktide muutmine/kustutamine andmebaasist - Andra 0,4p Tähtaeg: 18.04
+- hinnete/punktide muutmine/kustutamine andmebaasist - Andra 0,5p Tähtaeg: 18.04
 
 ### Sisselogimise kasutusjuhud:
 Kasutajana soovib õppejõud identifitseerida ennast veebilehele, et lisada/muuta tähtaegu/koduseid ülesandeid ning hindeid/punkte.
@@ -112,13 +112,13 @@ Taskid:
 - frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
 - backend(kasutaja tuvastamine andmebaasist) - Elina 3p Tähtaeg: 02.05
 
-### Aja järgi sorteerimised (tähtaegadele + hinnetele tudengi avalehel)
+### Aja järgi sorteerimised (tähtaegadele tudengil + hinnetele tudengi avalehel)
 
 ### Tähtaja vaatamise popup (Mis kuvaks ka tähtaja selgitust)
 
 ### Kalender tähtaegade lisamisele
 
-### Kontrollid tähtaja ja aine ja hinnete lisamistele (et ei saaks tühjade väljadega teha)
+### Kontrollid tähtaja ja aine lisamistele (et ei saaks tühjade väljadega teha)
 
 ### Aine muutmine/kustutamine (õppejõud)
 
