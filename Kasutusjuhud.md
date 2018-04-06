@@ -95,15 +95,6 @@ Taskid:
 
 # III iteratsioon
 
-### SEOSED (Kontrollida!!! vajadusel lisada):
-- tudengi seos ainega - ainele registreerimine
-- õppejõu seos ainega - aine lisamisel
-- tähtaegade lisamisel vaja seos külge luua ainega
-- tudengi ainete, tähtaegade ja hinnete kuvamine vastavalt sisseloginud kasutajale 
-- õppejõu ainete kuvamine vastavalt sisseloginud kasutajale
-
-### TESTID
-
 ### Sisselogimise kasutusjuhud:
 Kasutajana soovib õppejõud identifitseerida ennast veebilehele, et lisada/muuta tähtaegu ning hindeid.
 Kasutajana soovib tudeng identifitseerida ennast veebilehele, et näha õppejõudude poolt lisatud tähtaegu ning hindeid.
@@ -112,9 +103,15 @@ Taskid:
 - frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
 - backend(kasutaja tuvastamine andmebaasist) - Elina 3p Tähtaeg: 02.05
 
-### Tähtaja vaatamise popup (Mis kuvaks ka tähtaja selgitust)
+### SEOSED:
+- tudengi seos ainega - ainele registreerimine
+- õppejõu seos ainega - aine lisamisel
+- tudengi ainete, tähtaegade ja hinnete kuvamine vastavalt sisseloginud kasutajale 
+- õppejõu ainete kuvamine vastavalt sisseloginud kasutajale
 
-### Kontrollid tähtaja ja aine lisamistele (et ei saaks tühjade väljadega teha)
+### TESTID
+
+### Tähtaja vaatamise popup (Mis kuvaks ka tähtaja selgitust)
 
 ### Aine muutmine/kustutamine (õppejõud)
 
