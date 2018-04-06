@@ -1,31 +1,50 @@
 ## I iteratsiooni kasutusjuhud (1p = ~10h)
+
 ### Aine lisamine:
-Õppejõud soovib süsteemi lisada ainet, et tudengid saaksid ennast ainele registreerida ning õppejõud saaks panna neile tähtaegu/koduseid ülesandeid ning hindeid/punkte.
+Õppejõud soovib süsteemi lisada ainet, et tudengid saaksid ennast ainele registreerida ning õppejõud saaks panna neile tähtaegu ning hindeid.
+
 Taskid:
 - frontend(aine lisamise vormi loomine) - Kristin 0,3p Tähtaeg: 20.02
-andmebaasi loomine - Andra 0,5p Tähtaeg: 28.02
-- klass User, mis sisaldab @Entity annotatsiooni ja sisestada testkasutajad sinna - Andra 0,2p Tähtaeg: 07.02
-- aine lisamine andmebaasi ja sidumine õppejõuga - Andra 0,4p Tähtaeg: 07.02
-- aine kuvamine kasutaja(õppejõu) ainete nimekirjas - Andra 0,3p Tähtaeg: 07.02
-- lisatud aine kuvamine tudengi ainetele registreerimise nimekirjas - Andra 0,3p Tähtaeg: 07.02
+- andmebaasi loomine - Andra 0,5p Tähtaeg: 28.02
+- klass User, mis sisaldab @Entity annotatsiooni ja sisestada testkasutajad sinna - Andra 0,2p Tähtaeg: 07.03
+- aine lisamine andmebaasi ja sidumine õppejõuga - Andra 0,4p Tähtaeg: 07.03
+- aine kuvamine kasutaja(õppejõu) ainete nimekirjas - Andra 0,3p Tähtaeg: 07.03
+- lisatud aine kuvamine tudengi ainetele registreerimise nimekirjas - Andra 0,3p Tähtaeg: 07.03
 
 ### Ainele registreerimine:
-Tudeng soovib registreerida ennast ainele, et näha õppejõu poolt temale lisatud tähtaegu/koduseid ülesandeid ning hindeid/punkte.
+Tudeng soovib registreerida ennast ainele, et näha õppejõu poolt temale lisatud tähtaegu ning hindeid.
+
 Taskid:
 - frontend(ainele registreerimise vormi loomine) - Kristin - 0,3p Tähtaeg: 20.02
-- andmebaasis aine sidumine tudengiga - Kristin 0,4p Tähtaeg: 07.02
-- aine kuvamine kasutaja(tudengi) ainete nimekirjas - Kristin 0,3p Tähtaeg: 07.02
-- registreerunud tudengi kuvamine selle aine nimekirjas  - Kristin 0,3p Tähtaeg: 07.02
+- andmebaasis aine sidumine tudengiga - Kristin 0,4p Tähtaeg: 07.03
+- aine kuvamine kasutaja(tudengi) ainete nimekirjas - Kristin 0,3p Tähtaeg: 07.03
+- registreerunud tudengi kuvamine selle aine nimekirjas  - Kristin 0,3p Tähtaeg: 07.03
 
-### Tähtaegade/koduste ülesannete lisamine:
-Õppejõud soovib süsteemi lisada tähtaegu/koduseid ülesandeid, et tudengid saaksid näha õppejõu poolt lisatud tähtaegu/koduseid ülesandeid.
+### Tähtaegade lisamine:
+Õppejõud soovib süsteemi lisada tähtaegu, et tudengid saaksid näha õppejõu poolt lisatud tähtaegu.
+
 Taskid:
-- frontend(tähtaegade/koduste ülesannete lisamise vormi loomine) - Andra - 0,5p Tähtaeg: 20.02
-- tähtaegade/koduste ülesannete lisamine andmebaasi - Elina 0,4p Tähtaeg: 07.02
-- tähtaegade/koduste ülesannete kuvamine konkreetse aine tähtaegade/koduste ülesannete nimekirjas - Elina 0,3p Tähtaeg: 7.02
-- tähtaegade/koduste ülesannete kuvamine tudengile aine tähtaegade/koduste ülesannete nimekirjas - Elina 0,3p Tähtaeg: 7.02
+- frontend(tähtaegade lisamise vormi loomine) - Andra - 0,5p Tähtaeg: 20.02
+- tähtaegade lisamine andmebaasi - Andra 0,4p Tähtaeg: 07.03
+- tähtaegade kuvamine konkreetse aine tähtaegade nimekirjas - Andra 0,3p Tähtaeg: 7.03
+- tähtaegade kuvamine tudengile aine tähtaegade nimekirjas - Andra 0,3p Tähtaeg: 7.03
 
-Teeme valmis ka II iteratsiooni kasutusjuhtudele frontendid.   
+### Tähtaegade vaatamine:
+Tudeng soovib süsteemist vaadata õppejõudude poolt sisestatud tähtaegu, et saada ülevaade enda kohustustest õppetöös.
+
+Taskid:
+- frontend - Elina 0,5p Tähtaeg: 20.02
+- Tähtaegade kuvamine andmebaasist - Kristin 0,5p Tähtaeg: 7.03
+
+### Tähtaegade lisamine (tudengil iseendale)
+Tudeng soovib lisada iseendale tähtaegu, et kõik ülesanded oleksid ühest kohast kättesaadavad ja ei peaks mitmes kohas järge pidama.
+
+Taskid:
+- frontend - Elina 0,5p Tähtaeg: 20.02
+- Tähtaegade kuvamine andmebaasist - Kristin 0,5p Tähtaeg: 7.03
+
+
+Tegime valmis ka II iteratsiooni kasutusjuhtudele frontendid.   
 
 ## Grupitöö
 - Laadisime kõik vajalikud rakendused ja tegime kõikidele grupiliikmetele juurdepääsu.
