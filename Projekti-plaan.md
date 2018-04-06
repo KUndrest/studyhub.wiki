@@ -14,20 +14,20 @@ Mock-up (kõikidele):
 Mock-up (tudengile): 
 - tudeng näeb avalehe vaadet (uudistevoog + menüü valikud)
 - tudengil on võimalik registreerida ainetele
-- tudengil on võimalik vaadata ja hallata oma koduseid ülesandeid (tähtajad)
+- tudengil on võimalik vaadata ja hallata oma tähtaegu
 - tudengil on võimalik vaadata oma saadud hindeid
 
 Mock-up (õppejõule):
 - õppejõud näeb avalehe vaadet (ainete valikud ning menüü)
 - õppejõul on võimalik lisada ja muuta aineid
-- õppejõul on võimalik hallata koduseid ülesandeid
+- õppejõul on võimalik hallata tähtaegu
 - õppejõul on võimalik hallata hindeid
 
 Arendamine:
 - aine lisamine õppejõule
 - ainele registreerimine tudengile
-- tähtaegade/koduste ülesannete lisamine õppejõule
-- tähtaegade/koduste ülesannete vaatamine tudengile
+- tähtaegade lisamine õppejõule
+- tähtaegade vaatamine tudengile
 
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 Andmebaasi tegemine.
@@ -37,18 +37,18 @@ Andmebaasi tegemine.
 Arendamine:
 - registreerimine uudistajale
 - sisselogimine kasutajale
-- hinnete/punktide lisamine õppejõule
-- hinnete/punktide vaatamine tudengile
-- tähtaegade/koduste ülesannete muutmine/kustutamine õppejõule
-- hinnete/punktide muutmine/kustutamine õppejõule
+- hinnete lisamine õppejõule
+- hinnete vaatamine tudengile
+- tähtaegade muutmine/kustutamine õppejõule
+- hinnete muutmine/kustutamine õppejõule
 
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 
 ### 3. Iteratsioon
 
 Arendamine:
-- tähtaegade/koduste ülesannete lisamine tudengile
-- tähtaegade/koduste ülesannete muutmine/kustutamine tudengile
+- tähtaegade lisamine tudengile
+- tähtaegade muutmine/kustutamine tudengile
 - aine muutmine/kustutamine õppejõule
 - isikuandmete nägemine/muutmine kasutajale
 
