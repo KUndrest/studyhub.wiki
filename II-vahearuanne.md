@@ -1,82 +1,85 @@
 # II iteratsiooni kasutusjuhud (1p = ~10h)
 
-## Hinnete/punktide lisamine:
-Õppejõud soovib süsteemi lisada hindeid/punkte, et tudengid saaksid näha õppejõu poolt lisatud hindeid/punkte oma ainetes.
+### Hinnete lisamine:
+Õppejõud soovib süsteemi lisada hindeid, et tudengid saaksid näha õppejõu poolt lisatud hindeid oma ainetes.
 
 Taskid:
-- frontend(tabeli loomine tudengite nimekirja ja kuupäevadega, hinde/punktide lisamise võimaluse loomine) - Andra 0,5p Tähtaeg: 20.02
-- hinde/punkti lisamine andmebaasi - Andra 0.5p Tähtaeg: 28.03
-- hinnete/punktide kuvamine konkreetse aine hinnete/punktide tabelis - Andra 0,5p Tähtaeg: 28.03
+- frontend(tabeli loomine tudengite nimekirja ja kuupäevadega, hinde lisamise võimaluse loomine) - Andra 0,5p Tähtaeg: 20.02
+- hinde lisamine andmebaasi - Andra 0.5p Tähtaeg: 28.03
+- hinnete kuvamine konkreetse aine hinnete tabelis - Andra 2p Tähtaeg: 28.03
 
-## Hinnete/punktide vaatamine:
-Tudeng soovib süsteemist vaadata õppejõudude poolt sisestatud hindeid/punkte, et saada ülevaadet enda õppetöö seisust ning selle tulemustest.
+### Hinnete vaatamine:
+Tudeng soovib süsteemist vaadata õppejõudude poolt sisestatud hindeid, et saada ülevaadet enda õppetöö seisust ning selle tulemustest.
 
 Taskid:
 - frontend - Elina 0,5p Tähtaeg: 20.02
-- hinnete kuvamine andmebaasist - Andra 0,2p Tähtaeg: 28.03
+- hinnete kuvamine andmebaasist - Andra 0,5p Tähtaeg: 4.04
 
-## Tähtaegade/koduste ülesannete muutmine/kustutamine:
-Õppejõud soovib süsteemi lisatud tähtaegu/koduseid ülesandeid muuta/kustutada, et tudengid saaksid näha õppejõu poolt lisatud õigeid(muutunud) tähtaegu/koduseid ülesandeid või kustutamise korral mitte näha kustutatud tähtaegu/koduseid ülesandeid.
-
-Taskid:
-- frontend(tähtaegade/koduste ülesannete listile teha muuda ja kustuta nupud) - Andra 0,2p Tähtaeg: 20.02
-- tähtaegade/koduste ülesannete muutmine/kustutamine andmebaasist- Elina 0,4p Tähtaeg: 4.04
-
-## Tähtaegade/koduste ülesannete muutmine/kustutamine (tudeng enda omasid):
-Tudeng soovib enda poolt lisatud tähtaegu/koduseid ülesandeid muuta/kustutada, et oleks võimalik uuendada ja parandada infot tähtaegade/kodusete ülesannete kohta.
+### Tähtaegade muutmine/kustutamine:
+Õppejõud soovib süsteemi lisatud tähtaegu muuta/kustutada, et tudengid saaksid näha õppejõu poolt lisatud õigeid(muutunud) tähtaegu või kustutamise korral mitte näha kustutatud tähtaegu.
 
 Taskid:
-- frontend(tähtaegade/koduste ülesannete listile teha muuda ja kustuta nupud) - Andra 0,2p Tähtaeg: 20.02
-- tähtaegade/koduste ülesannete muutmine/kustutamine andmebaasist- Kristin 0,4p Tähtaeg: 4.04
+- frontend(tähtaegade listile teha muuda ja kustuta nupud) - Andra 0,2p Tähtaeg: 20.02
+- tähtaegade muutmine/kustutamine andmebaasis - Elina 0,5p Tähtaeg: 4.04
 
-## Registreerimise kasutusjuhud:
-Õppejõud soovib identifitseerida ennast veebilehe kasutajaks, et lisada/muuta tudengitele tähtaegu/koduseid ülesandeid ning hindeid/punkte. Tudeng soovib identifitseerida ennast veebilehe kasutajaks, et näha õppejõudude poolt lisatud tähtaegu/koduseid ülesandeid ning hindeid/punkte.
+### Tähtaegade muutmine/kustutamine (tudeng enda omasid):
+Tudeng soovib enda poolt lisatud tähtaegu muuta/kustutada, et oleks võimalik uuendada ja parandada infot tähtaegade kohta.
 
 Taskid:
+- frontend(tähtaegade listile teha muuda ja kustuta nupud) - Andra 0,2p Tähtaeg: 20.02
+- tähtaegade muutmine/kustutamine andmebaasis - Kristin 0,5p Tähtaeg: 4.04
+
+### Registreerimise kasutusjuhud:
+Õppejõud soovib identifitseerida ennast veebilehe kasutajaks, et lisada/muuta tudengitele tähtaegu ning hindeid.
+Tudeng soovib identifitseerida ennast veebilehe kasutajaks, et näha õppejõudude poolt lisatud tähtaegu ning hindeid.
+
+Taskid (kes ja kui kaua): 
 - frontendi tegemine(registreerimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
 - backend(kasutaja salvestamine andmebaasi) - Kristin 1p Tähtaeg: 21.03
 - kontrollid väljadele - Kristin 0,2p Tähtaeg: 21.03
 
-## Sisselogimise kasutusjuhud:
-Kasutajana soovib õppejõud identifitseerida ennast veebilehele, et lisada/muuta tähtaegu/koduseid ülesandeid ning hindeid/punkte. Kasutajana soovib tudeng identifitseerida ennast veebilehele, et näha õppejõudude poolt lisatud tähtaegu/koduseid ülesandeid ning hindeid/punkte.
+### Hinnete muutmine/kustutamine (õppejoud):
+Õppejõud soovib lisatud hindeid muuta/kustutada, et oleks võimalik uuendada ja parandada infot hinnete kohta.
 
 Taskid:
-- frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
-- backend(kasutaja tuvastamine andmebaasist) - Elina 1p Tähtaeg: 21.03
+- frontend(hinnete listile teha muuda ja kustuta nupud) - Elina 0,2p Tähtaeg: 20.02
+- hinnete muutmine/kustutamine andmebaasis - Andra 0,5p Tähtaeg: 11.04
 
 ## Grupitöö
-- Lisasime hinnete lisamise õppejõule ja hinnete vaatamise tudengile
-- Lisasime registreerimise ja sisselogimise võimaluse
-- Lisasime ülesannetele muutmise/kustutamise võimaluse õppejõule ja tudengile
-- Lisasime hinnete muutmise/kustutamise võimaluse õppejõule
+- Hinnete lisamine õppejõule
+- Hinnete vaatamine tudengile
+- Registreerimine süsteemi
+- Tähtaegade muutmine/kustutamine õppejõule ja tudengile
+- Hinnete muutmine/kustutamine õppejõule
 - Tegime disaini paremaks ja täiendasime/korrastasime palju HTMLe
 - Ühiktestisime põhifunktsionaalsust.
 
 ## Iga grupiliikme töö:
 Andra:
 - Hinnete lisamine õppejõule
-- Hinnete kuvamine tudengile
+- Hinnete muutmine/kustutamine õppejõule
 - Andmebaasi seoste parandused
 - Ühiktestimine
 
 Elina:
-- Sisselogimine
+- Hinnete kuvamine tudengile
 - Tähtaegade muutmine/kustutamine õppejõule ja tundegile
-- Hinnete muutmine/kustutamine õppejõule
-- Õppeaine muutmine/kustutamine õppejõule
+- Sisselogimise uurimine
 - Ühiktestimine
 
 Kristin:
-- Registreerimine
+- Registreerimine süsteemi
+- Ainele registreerimise parandus
 - Frontendi parandused + disain
 - Ühiktestimine
 
 ## Ülevaade:
 ### projekti seis
-Oleme jõudnud valmis teha kõik algselt plaanis olnud põhifunktsionaalsused. Edasi tahame parandada ja täiustada olemasolevat.
+Oleme jõudnud valmis teha kõik algselt plaanis olnud põhifunktsionaalsused - tähtaegade ja hinnete lisamise õppejõule ning tähtaegade ja hinnete kuvamise tudengile. 
+Edasi tahame parandada ja täiustada olemasolevat ning lisada sisselogimise võimaluse.
 
 ### tekkinud probleemid
-Probleeme on olnud sisselogimise ja tokenitega ning seoste loomisega.
+Probleeme on olnud sisselogimise ja tokenitega ning seoste loomisega. Martin soovitas jätta sisselogimise viimasesse iteratsiooni, nii tegime ka meie. Kuid see osa on ikkagi meie projektis oluline, sest meil on erinevad kasutajad, seega tuleb teha neile piiranguid jne teatud asjade nägemise ja kuvamise osas ning see võtab aega.
 
 ### kas on valdkondi, kus vajame abi
-oli..
+SISSELOGIMINE.
