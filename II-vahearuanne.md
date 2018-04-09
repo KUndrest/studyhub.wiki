@@ -56,7 +56,6 @@ Taskid:
 - Tähtaegade muutmine/kustutamine õppejõule ja tudengile
 - Hinnete muutmine/kustutamine õppejõule
 - Tegime disaini paremaks ja täiendasime/korrastasime palju HTMLe
-- Ühiktestisime põhifunktsionaalsust.
 
 ## Iga grupiliikme töö:
 Andra:
@@ -64,20 +63,17 @@ Andra:
 - Hinnete muutmine/kustutamine õppejõule
 - Andmebaasi seoste parandused
 - Sisselogimise uurimine
-- Ühiktestimine
 
 Elina:
 - Hinnete kuvamine tudengile
 - Tähtaegade muutmine/kustutamine õppejõule ja tudengile
 - Sisselogimise uurimine
-- Ühiktestimine
 
 Kristin:
 - Registreerimine süsteemi
 - Ainele registreerimise parandus
 - Frontendi täiendused/parandused + disain
 - Dokumendid Wikis
-- Ühiktestimine
 
 ## Ülevaade:
 ### projekti seis
