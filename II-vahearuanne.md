@@ -1,3 +1,7 @@
+Team name: StudyHub - Kristin Undrest, Andra Mataloja, Elina Meister
+
+Idee: StudyHub - tudengitele ja õppejõududele mõeldud keskkond, kus on võimalik saada ülevaade oma õppeainete kodutöödest ja tulemustest (hinded/punktid).
+
 # II iteratsiooni kasutusjuhud (1p = ~10h)
 
 ### Hinnete lisamine:
