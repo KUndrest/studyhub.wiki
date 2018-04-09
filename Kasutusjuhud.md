@@ -93,6 +93,10 @@ Taskid:
 - frontend(hinnete listile teha muuda ja kustuta nupud) - Elina 0,2p Tähtaeg: 20.02
 - hinnete muutmine/kustutamine andmebaasis - Andra 0,5p Tähtaeg: 11.04
 
++ palju disaini täiendusi
++ andmebaaside ja seoste muudatusi/täiendusi
++ frontendi muudatused (refreshimised + kuvamised)
+
 # III iteratsioon
 
 ### Sisselogimise kasutusjuhud:
@@ -108,10 +112,6 @@ Taskid:
 - õppejõu seos ainega - aine lisamisel
 - tudengi ainete, tähtaegade ja hinnete kuvamine vastavalt sisseloginud kasutajale 
 - õppejõu ainete kuvamine vastavalt sisseloginud kasutajale
-
-### TESTID
-
-### Headeri muutmine/kustutamine
 
 ### Tähtaja vaatamise popup (Mis kuvaks ka tähtaja selgitust)
 
