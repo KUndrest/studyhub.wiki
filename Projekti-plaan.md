@@ -57,7 +57,7 @@ Vigade parandus ja lõplik testimine
 ## Tööjaotus
 - Kõik programmeerime ning arutame ühiselt
 - Kristin hoolitseb dokumentatsiooni eest ning hoiab silma peal frontendil
-- Elina hoiab silma peal testimisel
+- Elina hoiab silma peal testimisel ja backendil
 - Andra hoiab silma peal backendil
 - Tööjaotuses proovime üksteist täiendada ja täpsemad ülesanded kujunevad jooksvalt
 
