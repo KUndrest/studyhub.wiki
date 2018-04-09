@@ -113,6 +113,10 @@ Taskid:
 - tudengi ainete, tähtaegade ja hinnete kuvamine vastavalt sisseloginud kasutajale 
 - õppejõu ainete kuvamine vastavalt sisseloginud kasutajale
 
+### home.html registreeri vormi radiobuttonid ei näita korralikult
+
+### studentcode'le teha home.js-is required väljaks (html-is ei saa teha, siis õppejõu regamine erroris ;) )
+
 ### Tähtaja vaatamise popup (Mis kuvaks ka tähtaja selgitust)
 
 ### Aine muutmine/kustutamine (õppejõud)
