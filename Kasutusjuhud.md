@@ -117,11 +117,11 @@ Taskid:
 
 ### studentcode'le teha home.js-is required väljaks (html-is ei saa teha, siis õppejõu regamine erroris ;) )
 
-### studenti lehtedel postidele aine kuvamine juurde
+### studenti lehtedel postidele aine kuvamine juurde - TEHTUD
 
 ### Tähtaja vaatamise popup (Mis kuvaks ka tähtaja selgitust)
 
-### Aine muutmine/kustutamine (õppejõud)
+### Aine muutmine/kustutamine (õppejõud) - TEHTUD
 
 ### Pealehe vaade (kui väiksem ekraan, siis vorm on pekkis)
 
