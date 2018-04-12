@@ -109,7 +109,7 @@ Taskid:
 - frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
 - backend(kasutaja tuvastamine andmebaasist) - Elina 3p Tähtaeg: 02.05
 
-### SEOSED:
+### SEOSED (kui sisselogimine tehtud, siis neid seoseid/toimimist kontrollida):
 - tudengi seos ainega - ainele registreerimine
 - õppejõu seos ainega - aine lisamisel
 - tudengi ainete, tähtaegade ja hinnete kuvamine vastavalt sisseloginud kasutajale 
@@ -117,9 +117,7 @@ Taskid:
 
 ### home.html registreeri vormi radiobuttonid ei näita korralikult
 
-### studentcode'le teha home.js-is required väljaks (html-is ei saa teha, siis õppejõu regamine erroris ;) )
-
-### studenti lehtedel postidele aine kuvamine juurde - TEHTUD
+### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;)
 
 ### Tähtaja vaatamise popup (Mis kuvaks ka tähtaja selgitust)
 
