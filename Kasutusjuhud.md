@@ -109,6 +109,20 @@ Taskid:
 - frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
 - backend(kasutaja tuvastamine andmebaasist) - Elina 3p Tähtaeg: 02.05
 
+### Aine muutmine/kustutamine (õppejõud)
+Õppejõud soovib lisatud ainet muuta/kustutada, et oleks võimalik uuendada ja parandada infot aine kohta.
+
+Taskid:
+- frontend(ainete listile teha muuda ja kustuta nupud) - Andra 0,2p Tähtaeg: 02.05
+- hinnete muutmine/kustutamine andmebaasis - Andra 0,5p Tähtaeg: 02.05
+
+### Tähtaja vaatamise vaade
+Õppejõud või tudeng soovib lisatud tähtaega vaadata, et näha ka tähtaja selgitust, mida muidu näha pole.
+
+Taskid:
+- frontend - Kristin 0,2p Tähtaeg: 02.05
+- tähtaja andmete kuvamine andmebaasist - Kristin 0,5p Tähtaeg: 02.05
+
 ### SEOSED (kui sisselogimine tehtud, siis neid seoseid/toimimist kontrollida):
 - tudengi seos ainega - ainele registreerimine
 - õppejõu seos ainega - aine lisamisel
@@ -116,14 +130,14 @@ Taskid:
 - õppejõu ainete kuvamine vastavalt sisseloginud kasutajale
 
 ### home.html registreeri vormi radiobuttonid ei näita korralikult
+- Kelleltki abi küsida? Kristin uuris, aga ei saanud hakkama
 
 ### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;)
-
-### Tähtaja vaatamise popup (Mis kuvaks ka tähtaja selgitust)
-
-### Aine muutmine/kustutamine (õppejõud) - TEHTUD
+- Elina uurib valideerimise asja Entitys edasi? -  ehk et kõik valideerimised vb sinna üle viia?
 
 ### Pealehe vaade (kui väiksem ekraan, siis vorm on pekkis)
+
+***
 
 ### Aja järgi sorteerimised (tähtaegadele tudengil + hinnetele tudengi avalehel)
 nice to have
