@@ -28,6 +28,7 @@ Arendamine:
 - ainele registreerimine tudengile
 - tähtaegade lisamine õppejõule
 - tähtaegade vaatamine tudengile
+- tähtaegade lisamine tudengile
 
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 Andmebaasi tegemine.
@@ -36,21 +37,25 @@ Andmebaasi tegemine.
 
 Arendamine:
 - registreerimine uudistajale
-- sisselogimine kasutajale
 - hinnete lisamine õppejõule
 - hinnete vaatamine tudengile
 - tähtaegade muutmine/kustutamine õppejõule
 - hinnete muutmine/kustutamine õppejõule
+- tähtaegade muutmine/kustutamine tudengile
 
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 
 ### 3. Iteratsioon
 
 Arendamine:
-- tähtaegade lisamine tudengile
-- tähtaegade muutmine/kustutamine tudengile
+- sisselogimine kasutajale
 - aine muutmine/kustutamine õppejõule
-- isikuandmete nägemine/muutmine kasutajale
+- tähtaja vaatamise vaade
+
+- nice to have things:
+- Aja järgi sorteerimised
+- Kalender tähtaegade lisamisele
+- Isikuandmete nägemine/muutmine
 
 Vigade parandus ja lõplik testimine
 
