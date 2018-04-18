@@ -4,18 +4,19 @@
 - dokumendid korras
 - PALJU paarisprogemisi
 - andmebaasi saime paremaks
+- saime valmis põhifunktsionaalsuse
 
 ## Halvad tähelepanekud (probleemid):
-- ei alustanud testide kirjutamist, leidsime tol hetkel, et need ebavajalikud
+- ei alustanud testide kirjutamist
 
 ***
 
 **Start** - backendi testimine
 
-**Stop** - ...
+**Stop** - vingumine ainekorralduse üle ( might not happen tho ;) )
 
-**Keep** - dokumentide haldus, motivatsioon, paarisproged, backend
+**Keep** - dokumentide haldus, paarisproged, backend
 
-**More** - ...
+**More** - motivatsioon 
 
 **Less** - frontend
