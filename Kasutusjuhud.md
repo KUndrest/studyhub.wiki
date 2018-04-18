@@ -120,7 +120,7 @@ Taskid:
 Õppejõud või tudeng soovib lisatud tähtaega vaadata, et näha ka tähtaja selgitust, mida muidu näha pole.
 
 Taskid:
-- frontend - Kristin 0,2p Tähtaeg: 02.05
+- frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 02.05
 - tähtaja andmete kuvamine andmebaasist - Kristin 0,5p Tähtaeg: 02.05
 
 ### SEOSED (kui sisselogimine tehtud, siis neid seoseid/toimimist kontrollida):
