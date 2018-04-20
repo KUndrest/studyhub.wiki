@@ -123,6 +123,13 @@ Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 02.05
 - tähtaja andmete kuvamine andmebaasist - Kristin 0,5p Tähtaeg: 02.05
 
+### Aine registreerimisel otsing
+Tudeng soovib nime järgi otsida õppejõudude lisatud kõikide ainete seast välja endale sobiva, millele seejärel saaks kergemini ennast registreerida.
+
+Taskid:
+- frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
+- otsingu funktsionaalsus, kuvamine ainult kindlaid aineid andmebaasist - Kristin 0,5p Tähtaeg: 09.05
+
 ### SEOSED (kui sisselogimine tehtud, siis neid seoseid/toimimist kontrollida):
 - tudengi seos ainega - ainele registreerimine
 - õppejõu seos ainega - aine lisamisel
