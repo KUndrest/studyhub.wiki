@@ -107,7 +107,7 @@ Kasutajana soovib tudeng identifitseerida ennast veebilehele, et näha õppejõu
 
 Taskid:
 - frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
-- backend(kasutaja tuvastamine andmebaasist) - Elina 3p Tähtaeg: 02.05
+- backend(kasutaja tuvastamine andmebaasist) - Elina, Andra, Kristin 3p Tähtaeg: 02.05
 
 ### Aine muutmine/kustutamine (õppejõud)
 Õppejõud soovib lisatud ainet muuta/kustutada, et oleks võimalik uuendada ja parandada infot aine kohta.
@@ -116,19 +116,12 @@ Taskid:
 - frontend(ainete listile teha muuda ja kustuta nupud) - Andra 0,2p Tähtaeg: 02.05
 - hinnete muutmine/kustutamine andmebaasis - Andra 0,5p Tähtaeg: 02.05
 
-### Tähtaja vaatamise vaade
-Õppejõud või tudeng soovib lisatud tähtaega vaadata, et näha ka tähtaja selgitust, mida muidu näha pole.
-
-Taskid:
-- frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 02.05
-- tähtaja andmete kuvamine andmebaasist - Kristin 0,5p Tähtaeg: 02.05
-
 ### Aine registreerimisel otsing
 Tudeng soovib nime järgi otsida õppejõudude lisatud kõikide ainete seast välja endale sobiva, millele seejärel saaks kergemini ennast registreerida.
 
 Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
-- otsingu funktsionaalsus, kuvamine ainult kindlaid aineid andmebaasist - Kristin 0,5p Tähtaeg: 09.05
+- otsingu funktsionaalsus, kuvamine ainult kindlaid aineid andmebaasist - Kristin 0,5p Tähtaeg: 02.05
 
 ### SEOSED (kui sisselogimine tehtud, siis neid seoseid/toimimist kontrollida):
 - tudengi seos ainega - ainele registreerimine
