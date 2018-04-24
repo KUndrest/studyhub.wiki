@@ -50,6 +50,7 @@ Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide
 Arendamine:
 - sisselogimine kasutajale
 - aine muutmine/kustutamine õppejõule
+-tähtaegade vaatamise vaade
 
 - nice to have things:
 - Aja järgi sorteerimised
