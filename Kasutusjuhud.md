@@ -109,21 +109,21 @@ Taskid:
 - frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
 - backend(kasutaja tuvastamine andmebaasist) - Elina, Andra, Kristin 3p Tähtaeg: 02.05
 
-### Aine muutmine/kustutamine (õppejõud)
+### Aine muutmine/kustutamine (õppejõud):
 Õppejõud soovib lisatud ainet muuta/kustutada, et oleks võimalik uuendada ja parandada infot aine kohta.
 
 Taskid:
 - frontend(ainete listile teha muuda ja kustuta nupud) - Andra 0,2p Tähtaeg: 02.05
 - hinnete muutmine/kustutamine andmebaasis - Andra 0,5p Tähtaeg: 02.05
 
-### Tähtaja vaatamise vaade
+### Tähtaja vaatamise vaade:
 Tudeng/õppejõud soovib näha tähtaaja terviklikku vaadet, et näha ka lisatud selgitust.
 
 Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - backend - Kristin 0,5p Tähtaeg: 02.05
 
-### Aine registreerimisel otsing
+### Aine registreerimisel otsing:
 Tudeng soovib nime järgi otsida õppejõudude lisatud kõikide ainete seast välja endale sobiva, millele seejärel saaks kergemini ennast registreerida.
 
 Taskid:
