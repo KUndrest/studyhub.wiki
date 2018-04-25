@@ -30,8 +30,8 @@ Arendamine:
 - tähtaegade vaatamine tudengile
 - tähtaegade lisamine tudengile
 
-Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 Andmebaasi tegemine.
+Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 
 ### 2. Iteratsioon
 
@@ -54,13 +54,10 @@ Arendamine:
 - tähtaegade vaatamise vaade
 - aine registreerimisel otsingu funktsionaalsus
 - piirangute täiendamine
-
-- nice to have things:
+- NICE TO HAVE THINGS:
 - Aja järgi sorteerimised
 - Kalender tähtaegade lisamisele
 - Isikuandmete nägemine/muutmine
-
-Vigade parandus ja lõplik testimine
 
 ## Tööjaotus
 - Kõik programmeerime ning arutame ühiselt (teeme palju koos programmeerimist)
