@@ -31,6 +31,7 @@ Arendamine:
 - tähtaegade lisamine tudengile
 
 Andmebaasi tegemine.
+
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 
 ### 2. Iteratsioon
