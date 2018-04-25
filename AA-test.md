@@ -12,3 +12,4 @@ Test:
 
 Testijateks olid tavalised tudengid, A grupis 2tk(neiu ja noormees), B grupis 2tk(neiu ja noormees).
 
+... tulemused siia lisada veel!!!
