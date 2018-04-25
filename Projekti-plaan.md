@@ -42,6 +42,7 @@ Arendamine:
 - tähtaegade muutmine/kustutamine õppejõule
 - hinnete muutmine/kustutamine õppejõule
 - tähtaegade muutmine/kustutamine tudengile
+- andmebaasi seosete täiendamine
 
 Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide peale!
 
@@ -50,7 +51,9 @@ Mõelda antud iteratsiooni kasutusjuhtude, erandite, veasõnumite ja kontrollide
 Arendamine:
 - sisselogimine kasutajale
 - aine muutmine/kustutamine õppejõule
--tähtaegade vaatamise vaade
+- tähtaegade vaatamise vaade
+- aine registreerimisel otsingu funktsionaalsus
+- piirangute täiendamine
 
 - nice to have things:
 - Aja järgi sorteerimised
@@ -60,7 +63,7 @@ Arendamine:
 Vigade parandus ja lõplik testimine
 
 ## Tööjaotus
-- Kõik programmeerime ning arutame ühiselt
+- Kõik programmeerime ning arutame ühiselt (teeme palju koos programmeerimist)
 - Kristin hoolitseb dokumentatsiooni eest ning hoiab silma peal frontendil
 - Elina hoiab silma peal testimisel ja backendil
 - Andra hoiab silma peal backendil
@@ -70,6 +73,6 @@ Vigade parandus ja lõplik testimine
 - iganädalased miitingud
 - iseseisev töö nädala jooksul, esmaspäeviti üksteise aitamine, teisipäeviti-kolmapäeviti miitingud
 - suhtlus Facebook Messengeris, Skype, TeamViewer
-- dokumendid Google Drives (k.a Wikis)
+- dokumendid Github Wikis
 - projekt GitHubis
 - IntelliJ ja Aurelia (Spring Boot)
