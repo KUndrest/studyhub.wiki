@@ -12,4 +12,8 @@ Test:
 
 Testijateks olid tavalised tudengid, A grupis 2tk(neiu ja noormees), B grupis 2tk(neiu ja noormees).
 
-... tulemused siia lisada veel!!!
+A grupp
+
+Probleeme Tarkvara aine lehel hinnete leidmisega: Kasutaja ei teadnud, et peab minema eraldi hinnete leheküljele. Samuti ei osanud leida pealkirja + nuppu, kuna see ei olnud clickable kursoriga.
+
+Radio button: ei näidanud korrektselt aktiveeringut.
