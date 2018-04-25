@@ -140,9 +140,9 @@ Taskid:
 - Kelleltki abi küsida? Kristin uuris, aga ei saanud hakkama
 
 ### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;)
-- Elina uurib valideerimise asja Entitys edasi? -  ehk et kõik valideerimised vb sinna üle viia?
+- üldse frontendi piiranguid täiendada!
 
-### Pealehe vaade (kui väiksem ekraan, siis vorm on pekkis)
+### Pealehe vaade (kui väiksem ekraan, siis vorm on pekkis) 
 
 ***
 
