@@ -1,5 +1,5 @@
 Test:
-1. Registreeri õpilase konto (Kristin Undrest, krundr@ttu.ee, parool123, 164670IABB)
+1. Registreeri õpilase konto (Tudeng Tud, tudeng@ttu.ee, parool123, 160000IABB)
 2. Vaata kõiki tähtaegu
 3. Lisa üks tähtaeg, mille pealkirjaks on "Kodutöö nr.3"
 4. Logi välja
