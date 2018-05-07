@@ -101,7 +101,7 @@ Taskid:
 
 # III iteratsioon
 
-### Sisselogimise kasutusjuhud:
+### Sisselogimise kasutusjuhud: _TEGEMATA_
 Kasutajana soovib õppejõud identifitseerida ennast veebilehele, et lisada/muuta tähtaegu ning hindeid.
 Kasutajana soovib tudeng identifitseerida ennast veebilehele, et näha õppejõudude poolt lisatud tähtaegu ning hindeid.
 
@@ -109,7 +109,7 @@ Taskid:
 - frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
 - backend(kasutaja tuvastamine andmebaasist) - Elina, Andra, Kristin 3p Tähtaeg: 02.05
 
-### Aine muutmine/kustutamine (õppejõud):
+### Aine muutmine/kustutamine (õppejõud): _KUSTUTAMINE TEGEMATA_
 Õppejõud soovib lisatud ainet muuta/kustutada, et oleks võimalik uuendada ja parandada infot aine kohta.
 
 Taskid:
@@ -123,26 +123,26 @@ Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - backend - Kristin 0,5p Tähtaeg: 02.05
 
-### Aine registreerimisel otsing:
+### Aine registreerimisel otsing: _TEGEMATA_
 Tudeng soovib nime järgi otsida õppejõudude lisatud kõikide ainete seast välja endale sobiva, millele seejärel saaks kergemini ennast registreerida.
 
 Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - otsingu funktsionaalsus, kuvamine ainult kindlaid aineid andmebaasist - Kristin 0,5p Tähtaeg: 09.05
 
-### SEOSED (kui sisselogimine tehtud, siis neid seoseid/toimimist kontrollida):
+### SEOSED (kui sisselogimine tehtud, siis neid seoseid/toimimist kontrollida): _TEGEMATA_
 - tudengi seos ainega - ainele registreerimine
 - õppejõu seos ainega - aine lisamisel
 - tudengi ainete, tähtaegade ja hinnete kuvamine vastavalt sisseloginud kasutajale 
 - õppejõu ainete kuvamine vastavalt sisseloginud kasutajale
 
-### home.html registreeri vormi radiobuttonid ei näita korralikult
+### TESTID - _TEGEMATA_
+
+### home.html registreeri vormi radiobuttonid ei näita korralikult _TEGEMATA_
 - Kelleltki abi küsida? Kristin uuris, aga ei saanud hakkama
 
-### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;)
-- üldse frontendi piiranguid täiendada!
-
-### Pealehe vaade (kui väiksem ekraan, siis vorm on pekkis) 
+### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;) _TEGEMATA_
+- üldse frontendi piiranguid täiendada! 
 
 ***
 
