@@ -55,7 +55,7 @@ Arendamine:
 - tähtaegade vaatamise vaade
 - aine registreerimisel otsingu funktsionaalsus
 - piirangute täiendamine
-- NICE TO HAVE THINGS:
+- NICE TO HAVE THINGS / tulevikusuund:
 - Aja järgi sorteerimised
 - Kalender tähtaegade lisamisele
 - Isikuandmete nägemine/muutmine
