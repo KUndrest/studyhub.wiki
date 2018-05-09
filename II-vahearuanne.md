@@ -37,7 +37,7 @@ Taskid:
 Õppejõud soovib identifitseerida ennast veebilehe kasutajaks, et lisada/muuta tudengitele tähtaegu ning hindeid.
 Tudeng soovib identifitseerida ennast veebilehe kasutajaks, et näha õppejõudude poolt lisatud tähtaegu ning hindeid.
 
-Taskid (kes ja kui kaua): 
+Taskid: 
 - frontendi tegemine(registreerimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
 - backend(kasutaja salvestamine andmebaasi) - Kristin 1p Tähtaeg: 21.03
 - kontrollid väljadele - Kristin 0,2p Tähtaeg: 21.03
