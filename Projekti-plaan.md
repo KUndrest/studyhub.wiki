@@ -55,10 +55,8 @@ Arendamine:
 - tähtaegade vaatamise vaade
 - aine registreerimisel otsingu funktsionaalsus
 - piirangute täiendamine
-- NICE TO HAVE THINGS / tulevikusuund:
-- Aja järgi sorteerimised
-- Kalender tähtaegade lisamisele
-- Isikuandmete nägemine/muutmine
+- seoste kontrollimine
+- testid
 
 ## Tööjaotus
 - Kõik programmeerime ning arutame ühiselt (teeme palju koos programmeerimist)
