@@ -108,6 +108,7 @@ Kasutajana soovib tudeng identifitseerida ennast veebilehele, et näha õppejõu
 Taskid:
 - frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
 - backend(kasutaja tuvastamine andmebaasist) - Elina, Andra, Kristin 3p Tähtaeg: 16.05
+- lisaks väljalogimine - Elina 0,3p Tähtaeg: 16.05
 
 ### Aine muutmine/kustutamine (õppejõud): _KUSTUTAMINE TEGEMATA_
 Õppejõud soovib lisatud ainet muuta/kustutada, et oleks võimalik uuendada ja parandada infot aine kohta.
@@ -123,7 +124,7 @@ Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - backend - Kristin 0,5p Tähtaeg: 02.05
 
-### Aine registreerimisel otsing: _TEGEMATA_
+### Aine registreerimisel otsing: _TEGEMATA_ (Andra proovib ka)
 Tudeng soovib nime järgi otsida õppejõudude lisatud kõikide ainete seast välja endale sobiva, millele seejärel saaks kergemini ennast registreerida.
 
 Taskid:
@@ -138,13 +139,12 @@ Taskid:
 
 ### TESTID - _TEGEMATA_
 
-### home.html registreeri vormi radiobuttonid ei näita korralikult _TEGEMATA_
-- Kelleltki abi küsida? Kristin uuris, aga ei saanud hakkama
+### home.html registreeri vormi radiobuttonid korda _TEGEMATA_
 
 ### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;) _TEGEMATA_
-- üldse frontendi piiranguid täiendada! 
+- piirangud üldiselt vist tehtud ja kontrollitud eks? v.a studentcode probleem
 
-### mittevajaliku eemaldamine
+### mittevajaliku eemaldamine _TEGEMATA_ (Kristin võib teha)
 - 'jäta mind meelde' ja 'unustasid parooli?'
 - eemaldada "minu andmed"
 - sorteerimise/filtreerimise nupud
