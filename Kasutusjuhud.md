@@ -144,10 +144,7 @@ Taskid:
 ### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;) _TEGEMATA_
 - üldse frontendi piiranguid täiendada! 
 
-***
-## Nice to have (tulevikusuund)
-
-- Aja järgi sorteerimised (tähtaegadele tudengil + hinnetele tudengi avalehel)
-- Kalender tähtaegade lisamisele
-- Isikuandmete nägemise/muutmise kasutusjuhud (tudengile ja õppejõule)
+### mittevajaliku eemaldamine
 - 'jäta mind meelde' ja 'unustasid parooli?'
+- eemaldada "minu andmed"
+- sorteerimise/filtreerimise nupud
