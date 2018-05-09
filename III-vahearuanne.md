@@ -41,7 +41,7 @@ Taskid:
 ### home.html registreeri vormi radiobuttonid korda (0,5p)
 
 ### frontendi piiranguid täiendada (0,5p)
-studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris
++ studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris
 
 ***
 
