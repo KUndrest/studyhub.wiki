@@ -107,7 +107,7 @@ Kasutajana soovib tudeng identifitseerida ennast veebilehele, et näha õppejõu
 
 Taskid:
 - frontend(sisselogimise vormi loomine) - Kristin 0,5p Tähtaeg: 20.02
-- backend(kasutaja tuvastamine andmebaasist) - Elina, Andra, Kristin 3p Tähtaeg: 02.05
+- backend(kasutaja tuvastamine andmebaasist) - Elina, Andra, Kristin 3p Tähtaeg: 16.05
 
 ### Aine muutmine/kustutamine (õppejõud): _KUSTUTAMINE TEGEMATA_
 Õppejõud soovib lisatud ainet muuta/kustutada, et oleks võimalik uuendada ja parandada infot aine kohta.
@@ -145,15 +145,9 @@ Taskid:
 - üldse frontendi piiranguid täiendada! 
 
 ***
+## Nice to have (tulevikusuund)
 
-### Aja järgi sorteerimised (tähtaegadele tudengil + hinnetele tudengi avalehel)
-nice to have
-
-### Kalender tähtaegade lisamisele
-nice to have
-
-### Isikuandmete nägemise/muutmise kasutusjuhud (tudengile ja õppejõule)
-nice to have
-
-### 'jäta mind meelde' ja 'unustasid parooli?'
-nice to have
+- Aja järgi sorteerimised (tähtaegadele tudengil + hinnetele tudengi avalehel)
+- Kalender tähtaegade lisamisele
+- Isikuandmete nägemise/muutmise kasutusjuhud (tudengile ja õppejõule)
+- 'jäta mind meelde' ja 'unustasid parooli?'
