@@ -38,9 +38,9 @@ Taskid:
 
 ### TESTID (0,5p)
 
-### home.html registreeri vormi radiobuttonid korda (0,5p)
+### Home.html registreeri vormi radiobuttonid korda (0,5p)
 
-### frontendi piiranguid täiendada (0,5p)
+### Frontendi piirangute täiendamine (0,5p)
 + studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris
 
 ***
@@ -62,4 +62,5 @@ Kristin:
 ## Ülevaade:
 ### projekti seis
 Oleme jõudnud valmis teha kõik algselt plaanis olnud põhifunktsionaalsused - tähtaegade ja hinnete lisamise õppejõule ning tähtaegade ja hinnete kuvamise tudengile. Lisaks kõik lisatud informatsiooni vaatamine/muutmine/kustutamine. Seejuures ka registreerimine ja sisselogimine. Lisaks kasutaja vaated on tehtud kahes erinevas vaates, olenevalt sellest, kas ta on tudeng või õppejõud.
+
 Tulevikusuund selles projektis oleksid info sorteerimine/filtreerimine, kasutaja andmete vaatamine/muutmine ja fronetndi elementide lisamine (nt kalender tähtaja lisamisel).
