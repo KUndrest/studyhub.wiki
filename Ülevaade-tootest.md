@@ -1,0 +1,1 @@
+Studyhub kui mugandatud õppekeskond haldamaks tudengi kogu õppetööga seonduva informatsiooni haldamist nii tudengi kui ka õppejõudude poolt.
