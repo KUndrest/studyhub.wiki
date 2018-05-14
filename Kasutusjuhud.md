@@ -131,7 +131,7 @@ Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - otsingu funktsionaalsus, kuvamine ainult kindlaid aineid andmebaasist - Kristin 0,5p Tähtaeg: 09.05
 
-### SEOSED: _TEGEMATA_
+### SEOSED: _TEGEMATA/KONTROLLIMATA_
 - tudengi seos ainega - ainele registreerimine
 - õppejõu seos ainega - aine lisamisel
 - tudengi ainete, tähtaegade ja hinnete kuvamine vastavalt sisseloginud kasutajale 
