@@ -124,7 +124,7 @@ Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - backend - Kristin 0,5p Tähtaeg: 02.05
 
-### Aine registreerimisel otsing: _TEGEMATA_ (Andra proovib ka)
+### Aine registreerimisel otsing: _TEGEMATA_
 Tudeng soovib nime järgi otsida õppejõudude lisatud kõikide ainete seast välja endale sobiva, millele seejärel saaks kergemini ennast registreerida.
 
 Taskid:
@@ -144,7 +144,7 @@ Taskid:
 ### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;) _TEGEMATA_
 - piirangud üldiselt vist tehtud ja kontrollitud eks? v.a studentcode probleem
 
-### mittevajaliku eemaldamine _TEGEMATA_ (Kristin võib teha)
+### mittevajaliku eemaldamine
 - 'jäta mind meelde' ja 'unustasid parooli?'
 - eemaldada "minu andmed"
 - sorteerimise/filtreerimise nupud
