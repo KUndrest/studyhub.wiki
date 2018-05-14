@@ -110,7 +110,7 @@ Taskid:
 - backend(kasutaja tuvastamine andmebaasist) - Elina, Andra, Kristin 3p Tähtaeg: 16.05
 - lisaks väljalogimine - Elina 0,3p Tähtaeg: 16.05
 
-### Aine muutmine/kustutamine (õppejõud): _KUSTUTAMINE TEGEMATA_
+### Aine muutmine/kustutamine (õppejõud): _MUUDA EI TOIMI_
 Õppejõud soovib lisatud ainet muuta/kustutada, et oleks võimalik uuendada ja parandada infot aine kohta.
 
 Taskid:
@@ -124,7 +124,7 @@ Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - backend - Kristin 0,5p Tähtaeg: 02.05
 
-### Aine registreerimisel otsing: _TEGEMATA_
+### Aine registreerimisel otsing: _EI TOIMI_
 Tudeng soovib nime järgi otsida õppejõudude lisatud kõikide ainete seast välja endale sobiva, millele seejärel saaks kergemini ennast registreerida.
 
 Taskid:
