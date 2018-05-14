@@ -139,7 +139,7 @@ Taskid:
 
 ### TESTID _TEGEMATA_
 
-### home.html registreeri vormi radiobuttonid korda _TEGEMATA_
+### home.html registreeri vormi radiobuttonid korda
 
 ### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;) _TEGEMATA_
 - piirangud üldiselt vist tehtud ja kontrollitud eks? v.a studentcode probleem
