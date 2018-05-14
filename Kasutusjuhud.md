@@ -124,20 +124,20 @@ Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - backend - Kristin 0,5p Tähtaeg: 02.05
 
-### Aine registreerimisel otsing: _EI TOIMI_
+### Aine registreerimisel otsing:
 Tudeng soovib nime järgi otsida õppejõudude lisatud kõikide ainete seast välja endale sobiva, millele seejärel saaks kergemini ennast registreerida.
 
 Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - otsingu funktsionaalsus, kuvamine ainult kindlaid aineid andmebaasist - Kristin 0,5p Tähtaeg: 09.05
 
-### SEOSED (kui sisselogimine tehtud, siis neid seoseid/toimimist kontrollida): _TEGEMATA_
+### SEOSED: _TEGEMATA_
 - tudengi seos ainega - ainele registreerimine
 - õppejõu seos ainega - aine lisamisel
 - tudengi ainete, tähtaegade ja hinnete kuvamine vastavalt sisseloginud kasutajale 
 - õppejõu ainete kuvamine vastavalt sisseloginud kasutajale
 
-### TESTID - _TEGEMATA_
+### TESTID _TEGEMATA_
 
 ### home.html registreeri vormi radiobuttonid korda _TEGEMATA_
 
