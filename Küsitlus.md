@@ -1,4 +1,6 @@
-küsitluse link
+[Küsitluse link](https://goo.gl/forms/iHSQTUjSp1KAQqfp1)
 
-tulemused (diagrammid ka)
-järeldused
+## Tulemused
+
+
+## Järeldused
