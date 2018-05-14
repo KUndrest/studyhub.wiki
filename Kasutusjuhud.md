@@ -110,7 +110,7 @@ Taskid:
 - backend(kasutaja tuvastamine andmebaasist) - Elina, Andra, Kristin 3p Tähtaeg: 16.05
 - lisaks väljalogimine - Elina 0,3p Tähtaeg: 16.05
 
-### Aine muutmine/kustutamine (õppejõud): _MUUDA EI TOIMI_
+### Aine muutmine/kustutamine (õppejõud): 
 Õppejõud soovib lisatud ainet muuta/kustutada, et oleks võimalik uuendada ja parandada infot aine kohta.
 
 Taskid:
@@ -138,8 +138,6 @@ Taskid:
 - õppejõu ainete kuvamine vastavalt sisseloginud kasutajale
 
 ### TESTID _TEGEMATA_
-
-### home.html registreeri vormi radiobuttonid korda
 
 ### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;) _TEGEMATA_
 - piirangud üldiselt vist tehtud ja kontrollitud eks? v.a studentcode probleem
