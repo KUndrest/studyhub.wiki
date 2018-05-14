@@ -46,21 +46,30 @@ Taskid:
 ***
 
 ## Grupitöö
-- 
+- Sisselogimine
+- Aine muutmine/kustutamine
+- Tähtaja vaatamise vaade
+- Piirangute täiendamine
+- Testid
+- Seosete kontrollid
 
 ## Iga grupiliikme töö:
 Andra:
 - Sisselogimine
+- Aine muutmine/kustutamine
+- Tähtaja vaatamise vaade
 
 Elina:
 - Sisselogimine uurimine
+- Aine muutmine/kustutamine
 
 Kristin:
 - Sisselogimine
+- Tähtaja vaatamise vaade
 - Dokumendid Wikis
 
 ## Ülevaade:
 ### projekti seis
 Oleme jõudnud valmis teha kõik algselt plaanis olnud põhifunktsionaalsused - tähtaegade ja hinnete lisamise õppejõule ning tähtaegade ja hinnete kuvamise tudengile. Lisaks kõik lisatud informatsiooni vaatamine/muutmine/kustutamine. Seejuures ka registreerimine ja sisselogimine. Lisaks kasutaja vaated on tehtud kahes erinevas vaates, olenevalt sellest, kas ta on tudeng või õppejõud.
 
-Tulevikusuund selles projektis oleksid info sorteerimine/filtreerimine, kasutaja andmete vaatamine/muutmine ja fronetndi elementide lisamine (nt kalender tähtaja lisamisel).
+Tulevikusuund selles projektis oleksid info sorteerimine/filtreerimine, kasutaja andmete vaatamine/muutmine ja frontendi elementide lisamine (nt kalender tähtaja lisamisel).
