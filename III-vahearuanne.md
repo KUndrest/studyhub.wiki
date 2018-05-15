@@ -34,14 +34,13 @@ Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - otsingu funktsionaalsus, kuvamine ainult kindlaid aineid andmebaasist - Kristin 0,5p Tähtaeg: 09.05
 
-### SEOSETE kontrollimine (0,3p)
+### SEOSETE kontrollimine/täiendamine (0,3p)
 
 ### TESTID (0,5p)
 
 ### Home.html registreeri vormi radiobuttonid korda (0,5p)
 
 ### Frontendi piirangute täiendamine (0,5p)
-+ studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris
 
 ***
 
