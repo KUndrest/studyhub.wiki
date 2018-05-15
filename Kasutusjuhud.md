@@ -101,7 +101,7 @@ Taskid:
 
 # III iteratsioon
 
-### Sisselogimise kasutusjuhud: _TEGEMATA_
+### Sisselogimise kasutusjuhud:
 Kasutajana soovib õppejõud identifitseerida ennast veebilehele, et lisada/muuta tähtaegu ning hindeid.
 Kasutajana soovib tudeng identifitseerida ennast veebilehele, et näha õppejõudude poolt lisatud tähtaegu ning hindeid.
 
@@ -131,16 +131,15 @@ Taskid:
 - frontend(vormi tegemine) - Kristin 0,2p Tähtaeg: 20.02
 - otsingu funktsionaalsus, kuvamine ainult kindlaid aineid andmebaasist - Kristin 0,5p Tähtaeg: 09.05
 
-### SEOSED: _TEGEMATA/KONTROLLIMATA_
+### SEOSED kontrollida/täiendada:
 - tudengi seos ainega - ainele registreerimine
 - õppejõu seos ainega - aine lisamisel
 - tudengi ainete, tähtaegade ja hinnete kuvamine vastavalt sisseloginud kasutajale 
 - õppejõu ainete kuvamine vastavalt sisseloginud kasutajale
 
-### TESTID _TEGEMATA_
+### TESTID
 
-### studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris ;) _TEGEMATA_
-- piirangud üldiselt vist tehtud ja kontrollitud eks? v.a studentcode probleem
+### piirangute täiendamine + studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris
 
 ### mittevajaliku eemaldamine
 - 'jäta mind meelde' ja 'unustasid parooli?'
