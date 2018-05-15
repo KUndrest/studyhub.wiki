@@ -27,7 +27,7 @@ Testijateks olid tavalised tudengid, A grupis 10tk ja B grupis 10tk.
 - 4/10 - hinde lisamine on veidi arusaamatu alguses
 
 ***
-Testi tulemusi võrreldes on näha, et kasutajaliideses on märgatud mõlema grupi poolt teatud probleeme. Oleme nendega ka ise kursis ja teadsime, mis võib olla lehe kasutuse juures ebameeldiv//arusaamatu :)
+Testi tulemusi võrreldes on näha, et kasutajaliideses on märgatud mõlema grupi poolt teatud probleeme. Oleme nendega ka ise kursis ja teadsime, mis võib olla lehe kasutuse juures ebameeldiv/arusaamatu :)
 - Radio buttoni probleem, mis oli kõigil testijatel, on tänaseks parandatud.
 - Lahendasime ka probleemi, mis on seotud "Lisa tähtaja" leidmisega ja paigutasime selle üles poole
 
