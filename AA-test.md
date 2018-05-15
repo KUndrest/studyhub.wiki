@@ -1,9 +1,9 @@
 Test:
-1. Registreeri õpilase konto (N:Tudeng Tud, tudeng@ttu.ee, parool123, 160000IABB)
+1. Registreeri õpilase konto
 2. Vaata kõiki tähtaegu
 3. Lisa üks tähtaeg, mille pealkirjaks on "Kodutöö nr.3"
 4. Logi välja
-5. Registreeri õpetaja konto (N:Õppejõud Õps, oppejoud@ttu.ee, parool000)
+5. Registreeri õpetaja konto 
 6. Sisene Tarkvaratehnika ainesse
 7. Lisa uus hinnete pealkiri "Projekti kaitsmine", mille ühikuks on punktid
 8. Lisa hindeks Peeter Rebasele "12"
