@@ -10,13 +10,26 @@ Test:
 
 ***
 
-Testijateks olid tavalised tudengid, A grupis 2tk(neiu ja noormees), B grupis 2tk(neiu ja noormees).
+Testijateks olid tavalised tudengid, A grupis 10tk ja B grupis 10tk.
 
-A grupp
+**A grupp**
 
-Probleeme Tarkvara aine lehel hinnete leidmisega: Kasutaja ei teadnud, et peab minema eraldi hinnete leheküljele. 
-Radio button: ei näidanud korrektselt aktiveeringut konto registreerimisel.
+- 10/10 - Radio button: ei näidanud kontode registreerimisel korrektselt aktiveeringut tudengi/õppejõu staatusel.
+- 7/10 - probleeme hinnete lehe leidmisega: kasutaja ei teadnud, et peab minema eraldi hinnete leheküljele.
+- 4/10 - probleeme "Lisa tähtaeg" koha leidmisega: ei hakanud kohe silma, kuna asus tähtaegade all. 
+- 2/10 - hinde lisamine on veidi arusaamatu alguses
 
-B grupp
+**B grupp**
 
-Õpilase kontole registreerides, ei aktiveerunud tudengi staatuse radio button. Lisa tähtaeg koha leidmine ei hakanud kohe silma, kuna asus tähtaegade all. Hinde lisamisel läks veidi rohkem aega, et aru saada, et hinde lisamiseks peab sisenema hinnete lehele lehekülje päiselt.
+- 10/10 - Radio button: ei näidanud kontode registreerimisel korrektselt aktiveeringut tudengi/õppejõu staatusel. 
+- 5/10 - probleeme hinnete lehe leidmisega: kasutaja ei teadnud, et peab minema eraldi hinnete leheküljele.
+- 3/10 - probleeme "Lisa tähtaeg" koha leidmisega: ei hakanud kohe silma, kuna asus tähtaegade all. 
+- 4/10 - hinde lisamine on veidi arusaamatu alguses
+
+***
+Testi tulemusi võrreldes on näha, et kasutajaliideses on märgatud mõlema grupi poolt teatud probleeme. Oleme nendega ka ise kursis ja teadsime, mis võib olla lehe kasutuse juures ebameeldiv//arusaamatu :)
+- Radio buttoni probleem, mis oli kõigil testijatel, on tänaseks parandatud.
+- Lahendasime ka probleemi, mis on seotud "Lisa tähtaja" leidmisega ja paigutasime selle üles poole
+
+Hinnete lehe leidmisega ja hinnete lisamise süsteemi kohta arvame seda, et juba teisel kasutuskorral on kasutajal asi teada, et kus/mis/kuidas ning süsteem ise on tegelikult lihtne.
+
