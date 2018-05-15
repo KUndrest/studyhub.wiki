@@ -139,9 +139,9 @@ Taskid:
 
 ### TESTID
 
-### piirangute täiendamine + studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris
+### Piirangute täiendamine + studentcode'le teha home.js-is required väljaks, html-is ei saa teha, siis õppejõu regamine erroris
 
-### mittevajaliku eemaldamine
+### mittevajaliku eemaldamine:
 - 'jäta mind meelde' ja 'unustasid parooli?'
 - eemaldada "minu andmed"
 - sorteerimise/filtreerimise nupud
