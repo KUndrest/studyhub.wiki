@@ -49,6 +49,7 @@ Taskid:
 - Sisselogimine
 - Aine muutmine/kustutamine
 - Tähtaja vaatamise vaade
+- Aine registreerimisel otsing
 - Piirangute täiendamine
 - Testid
 - Seosete kontrollid
@@ -57,16 +58,19 @@ Taskid:
 Andra:
 - Sisselogimine
 - Aine muutmine/kustutamine
-- Tähtaja vaatamise vaade
+- Testid
+- Seosed
 
 Elina:
-- Sisselogimine uurimine
+- Sisselogimine
 - Aine muutmine/kustutamine
 
 Kristin:
-- Sisselogimine
 - Tähtaja vaatamise vaade
+- Aine registreerimisel otsing (tudengile)
+- Piirangute täiendamine
 - Dokumendid Wikis
+
 
 ## Ülevaade:
 ### projekti seis
