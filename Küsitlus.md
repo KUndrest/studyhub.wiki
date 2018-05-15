@@ -1,3 +1,4 @@
+Küsitluse vastajad on Infotehnoloogia teaduskonna tudengid, enamus neist Äriinfotehnoloogia õppekaval õppivad.
 ## Tulemused
 ![](https://github.com/KUndrest/studyhub/blob/master/k%C3%BCsitluse%20diagrammid/1.PNG?raw=true)
 ![](https://github.com/KUndrest/studyhub/blob/master/k%C3%BCsitluse%20diagrammid/2.PNG?raw=true)
@@ -11,3 +12,6 @@
 ![](https://github.com/KUndrest/studyhub/blob/master/k%C3%BCsitluse%20diagrammid/8.PNG?raw=true)
 
 ## Järeldused
+Nagu küsitluse tulemustest on näha, kasutavad tudengid palju erinevaid keskkondi ja seda vaid ühe semestri jooksul. Seega terve ülikooli ajal võib see arv veelgi kasvada.
+96% vastanutest ei ole rahul praeguse olukorraga, seega meie ideel on igati tulevikku!
+Veel saime kinnitust, et meie süsteemi põhifunktsionaalsused on täpselt need, mida tudengid sooviksid.
