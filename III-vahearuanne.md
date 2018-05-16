@@ -75,4 +75,4 @@ Kristin:
 ### projekti seis
 Oleme jõudnud valmis teha kõik algselt plaanis olnud põhifunktsionaalsused - tähtaegade ja hinnete lisamise õppejõule ning tähtaegade ja hinnete kuvamise tudengile. Lisaks kõik lisatud informatsiooni vaatamine/muutmine/kustutamine. Seejuures ka registreerimine ja sisselogimine. Lisaks kasutaja vaated on tehtud kahes erinevas vaates, olenevalt sellest, kas ta on tudeng või õppejõud.
 
-Tulevikusuund selles projektis oleksid info sorteerimine/filtreerimine, kasutaja andmete vaatamine/muutmine ja frontendi elementide lisamine (nt kalender tähtaja lisamisel).
+Tulevikusuund selles projektis oleksid info sorteerimine/filtreerimine, kasutaja andmete vaatamine/muutmine ja frontendi elementide lisamine (nt kalender tähtaja lisamisel). Lisaks integreerimine olemasoleva ÕISiga.
